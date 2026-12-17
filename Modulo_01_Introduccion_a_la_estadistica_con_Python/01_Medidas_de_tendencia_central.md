@@ -2,7 +2,11 @@
 
 **El poder de la estadística · Google | Módulo 1 · Estadística descriptiva | Milton Valle Lora**
 
+<br>
+
 [Volver al índice del módulo](./README.md)
+
+<br>
 
 > Si nueve de cada diez viviendas cuestan 100 000 USD, ¿cómo puede ser que el precio promedio sea de 190 000 USD?
 
