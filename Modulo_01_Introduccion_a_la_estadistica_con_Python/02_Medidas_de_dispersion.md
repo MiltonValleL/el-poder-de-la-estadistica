@@ -2,7 +2,11 @@
 
 **El poder de la estadística · Google | Módulo 1 · Estadística descriptiva | Milton Valle Lora**
 
+<br>
+
 [Volver al índice del módulo](./README.md)
+
+<br>
 
 > En marzo, dos ciudades registraron temperaturas medias de 66 °F y 64 °F. ¿En cuál de ellas describe mejor la media la temperatura de un día cualquiera?
 
@@ -197,8 +201,11 @@ datos = [8, 10, 12]
 
 print("Media y rango:", mean(datos), max(datos) - min(datos))
 print("Varianza y desviación muestrales:", variance(datos), stdev(datos))
-print("Varianza y desviación poblacionales:",
-      round(pvariance(datos), 2), round(pstdev(datos), 2))
+print(
+    "Varianza y desviación poblacionales:",
+    round(pvariance(datos), 2),
+    round(pstdev(datos), 2),
+)
 
 assert variance(datos) == 4
 assert stdev(datos) == 2
