@@ -6,19 +6,35 @@
 
 > Si nueve de cada diez viviendas cuestan 100 000 USD, ¿cómo puede ser que el precio promedio sea de 190 000 USD?
 
+<br>
+
+---
+
 ## 01 — Introducción y contexto
 
 Al explorar datos, conviene responder dos preguntas. **¿Dónde está el centro?** Las medidas de tendencia central lo describen desde distintas perspectivas. **¿Cuánto varían los datos?** Las medidas de dispersión describen esa variabilidad.
 
 Por ejemplo, tanto `7, 8, 9` como `1, 8, 15` tienen media y mediana iguales a **8**. Sin embargo, el segundo conjunto se extiende mucho más. Conocer el centro es un primer paso para explorar una distribución.
 
+<br>
+
+---
+
 ## 02 — Objetivos de aprendizaje
 
 Al terminar, podrás **calcular** las tres medidas, **explicar** cómo influye un valor extremo y **justificar** qué medida comunicar según la pregunta del análisis.
 
+<br>
+
+---
+
 ## 03 — Conocimientos previos
 
 En el ejemplo de las viviendas, cada casa es una **observación** y su precio es una **variable cuantitativa**. En una encuesta, la valoración del servicio es una **variable categórica**. La **frecuencia** indica cuántas veces aparece cada valor o categoría.
+
+<br>
+
+---
 
 ## 04 — Fundamentos conceptuales
 
@@ -27,6 +43,8 @@ En el ejemplo de las viviendas, cada casa es una **observación** y su precio es
 | **Media** | ¿Cuánto correspondería a cada observación si repartiéramos el total por igual? | Sumar y dividir |
 | **Mediana** | ¿Qué valor ocupa el centro al ordenar los datos? | Ordenar y localizar |
 | **Moda** | ¿Qué valor o categoría aparece más veces? | Contar y comparar |
+
+<br>
 
 ### 4.1 — Media aritmética
 
@@ -41,6 +59,8 @@ Cuatro de los cinco valores están por debajo de 20. El **70** eleva la media po
 
 > [!NOTE]
 > La primera enumeración de la transcripción omite el **7**. La lista ordenada del video permite recuperar los cinco valores y verificar la suma de 100.
+
+<br>
 
 ### 4.2 — Mediana
 
@@ -63,6 +83,8 @@ $$
 
 > [!TIP]
 > **Prueba mental.** Sustituye 70 por 700 en la lista de cinco datos. La media pasa de **20 a 146**. La mediana sigue en **8** porque el tercer dato conserva su posición. Así se entiende la resistencia de la mediana a los valores extremos.
+
+<br>
 
 ### 4.3 — Moda
 
@@ -91,6 +113,10 @@ flowchart TD
     E --> G["Útil para describir un caso típico con extremos"]
 ```
 
+<br>
+
+---
+
 ## 06 — Ejemplo resuelto · El precio de diez viviendas
 
 Nueve casas cuestan **100 000 USD** cada una y una cuesta **1 000 000 USD**. El precio total es de **1 900 000 USD**.
@@ -103,6 +129,10 @@ Al ordenar los diez precios, las posiciones **5 y 6** corresponden a casas de 10
 
 > [!IMPORTANT]
 > **Para orientar a un comprador**, comunicaría la mediana de 100 000 USD y añadiría que nueve de las diez casas visitadas tienen ese precio. **Para repartir el costo total** entre diez socios a partes iguales, usaría la media de 190 000 USD. Ambas cifras describen las mismas diez viviendas.
+
+<br>
+
+---
 
 ## 07 — Cálculo con Python · Comprobación opcional
 
@@ -128,11 +158,19 @@ Si todos los valores son distintos, `multimode()` devuelve todos porque empatan 
 
 </details>
 
+<br>
+
+---
+
 ## 08 — Aplicaciones prácticas · Sistemas eléctricos
 
 **Ejemplo complementario.** Cinco interrupciones de servicio duraron 5, 7, 8, 10 y 70 minutos. Para describir el evento típico, informa la **mediana de 8 minutos**. Para recuperar el tiempo acumulado, multiplica la **media de 20 minutos** por los cinco eventos. Obtienes **100 minutos**.
 
 El evento de 70 minutos merece una revisión propia. Si lo eliminaras por ser extremo, perderías el 70 % del tiempo acumulado.
+
+<br>
+
+---
 
 ## 09 — Errores frecuentes
 
@@ -142,6 +180,10 @@ El evento de 70 minutos merece una revisión propia. Si lo eliminaras por ser ex
 | Elegir el número más grande como moda | Compara las frecuencias de aparición. |
 | Interpretar cualquier promedio como un caso típico | Contrasta media y mediana e inspecciona la distribución. |
 | Descartar automáticamente un valor extremo | Verifica su origen y determina si representa un evento real. |
+
+<br>
+
+---
 
 ## 10 — Ideas clave y repaso activo
 
@@ -161,6 +203,10 @@ Intenta resolver estas preguntas sin consultar las secciones anteriores.
 3. La categoría con **40 votos** es la moda. Representa el 40 %, por lo que carece de mayoría absoluta.
 
 </details>
+
+<br>
+
+---
 
 ## 11 — Fuentes y lecturas complementarias
 
