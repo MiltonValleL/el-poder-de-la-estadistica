@@ -10,7 +10,7 @@
 
 1. [Repasar las medidas de tendencia central](./01_Medidas_de_tendencia_central.md)
 
-2. [Repasar las medidas de dispersión]()
+2. [Repasar las medidas de dispersión](./02_Medidas_de_dispersion.md)
 
 ---
 
