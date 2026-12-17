@@ -50,15 +50,12 @@ En el ejemplo de las viviendas, cada casa es una **observación** y su precio es
 
 La **media** incorpora la magnitud de cada observación. Si $x_i$ representa cada valor y $n$ es la cantidad de datos, la media muestral es
 
-$$
+$$\LARGE
 \bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i
 =\frac{5+7+8+10+70}{5}=\frac{100}{5}=\boxed{20}
 $$
 
 Cuatro de los cinco valores están por debajo de 20. El **70** eleva la media porque aporta por sí solo el 70 % de la suma.
-
-> [!NOTE]
-> La primera enumeración de la transcripción omite el **7**. La lista ordenada del video permite recuperar los cinco valores y verificar la suma de 100.
 
 <br>
 
@@ -73,7 +70,7 @@ La **mediana** depende de la posición de los datos ordenados. Al menos la mitad
 
 Si $x_{(k)}$ es el dato que ocupa la posición $k$ al ordenar de menor a mayor, empezando en 1, entonces
 
-$$
+$$\LARGE
 \mathrm{Mediana}=
 \begin{cases}
 x_{((n+1)/2)} & \text{si } n \text{ es impar} \\
@@ -97,6 +94,10 @@ La **moda** es el valor o categoría de mayor frecuencia. Siguiendo la convenci�
 | 1, 2, 2, 4, 4 | 2 | Dos modas, **2 y 4** |
 
 En la encuesta del video, las opciones son *mala*, *mediocre*, *buena* y *excelente*. La barra más alta corresponde a **mala**. Esa es la moda. Para saber si más del 50 % eligió esa respuesta, también necesitaríamos conocer las frecuencias.
+
+<br>
+
+---
 
 ## 05 — ¿Qué medida conviene elegir y por qué?
 
@@ -154,7 +155,7 @@ print(mean(precios), median(precios), multimode(precios))
 # 190000 100000.0 [100000]
 ```
 
-Si todos los valores son distintos, `multimode()` devuelve todos porque empatan en frecuencia. Para seguir la convención del curso, indica «sin moda» cuando ninguno se repite.
+Si todos los valores son distintos, `multimode()` devuelve todos porque empatan en frecuencia. Para seguir la convención del curso, indica **«sin moda»** cuando ninguno se repite.
 
 </details>
 
@@ -207,9 +208,3 @@ Intenta resolver estas preguntas sin consultar las secciones anteriores.
 <br>
 
 ---
-
-## 11 — Fuentes y lecturas complementarias
-
-- **Fuente principal** · Google, *El poder de la estadística* → *Estadística descriptiva* → *Medidas de tendencia central*. Resumen elaborado a partir de la transcripción del video.
-- **Material complementario** · La notación formal, el diagrama, la comprobación en Python, el ejemplo eléctrico y las preguntas de repaso amplían el contenido del video.
-- **Conexión con el siguiente tema** · Al estudiar las **medidas de dispersión**, vuelve a los dos conjuntos de la introducción. ¿Cómo cuantificarías la diferencia entre ellos?
