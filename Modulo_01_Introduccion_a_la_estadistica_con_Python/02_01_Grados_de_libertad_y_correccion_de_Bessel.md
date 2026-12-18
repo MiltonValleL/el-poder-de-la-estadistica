@@ -85,18 +85,20 @@ Vuelve a las tres tarjetas y colócalas con el reverso hacia arriba. Ves **−2*
 
 **¿Puedes descubrir el número oculto sin mirar el frente?**
 
+<br>
+
 <details>
 <summary>Descubrir la tercera desviación</summary>
 
-La suma de las tres desviaciones debe ser cero. Si llamamos $d$ al valor oculto, tenemos
-
-$$
--2+0+d=0 \quad\Longrightarrow\quad \boxed{d=+2}
-$$
-
-Si la tarjeta oculta fuera la primera, también podrías deducirla a partir de las otras dos. La restricción afecta al conjunto entero.
+> La suma de las tres desviaciones debe ser cero. Si llamamos $d$ al valor oculto, tenemos
+>
+> $\displaystyle -2 + 0 + d = 0 \quad\Longrightarrow\quad \boxed{d = +2}$
+>
+> Si la tarjeta oculta fuera la primera, también podrías deducirla a partir de las otras dos. La restricción afecta al conjunto entero.
 
 </details>
+
+<br><br>
 
 ¿Por qué tienen que sumar cero? Para calcular cada desviación restamos 10 una vez. Entre las tres restamos exactamente la suma original.
 
