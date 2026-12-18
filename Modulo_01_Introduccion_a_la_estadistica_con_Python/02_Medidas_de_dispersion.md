@@ -16,7 +16,7 @@
 
 ## 01 — Introducción y contexto
 
-La [lección anterior](./01_Medidas_de_tendencia_central.md) nos ayudó a localizar el **centro** de los datos. Ahora queremos saber cuánto se separan los valores entre sí y respecto de ese centro. Esa variabilidad se llama **dispersión**.
+La [lección anterior](./01_Medidas_de_tendencia_central.md) nos ayudó a localizar el **centro** de los datos. **Ahora queremos saber cuánto se separan los valores entre sí y respecto de ese centro**. Esa variabilidad se llama `dispersión`.
 
 <br>
 
@@ -25,7 +25,10 @@ La [lección anterior](./01_Medidas_de_tendencia_central.md) nos ayudó a locali
 | A | 25, 30, 35 | 90 | **30** | 5, 0, 5 |
 | B | 5, 10, 75 | 90 | **30** | 25, 20, 45 |
 
-Si tuvieras que adivinar un valor de cada conjunto usando solo la media, elegirías 30 en ambos. En A te equivocarías como máximo en 5 unidades. En B, incluso el valor más cercano está a 20 unidades de tu respuesta.
+>Si tuvieras que adivinar un valor de cada conjunto usando solo la media, elegirías 30 en ambos.
+>
+>- En A te equivocarías como máximo en 5 unidades.
+>- En B, incluso el valor más cercano está a 20 unidades de tu respuesta.
 
 <br>
 
@@ -51,7 +54,7 @@ Si tuvieras que adivinar un valor de cada conjunto usando solo la media, elegir�
 
 - En una muestra de $\large n$ observaciones, $\large x_i$ representa el dato que ocupa la posición $\large i$ y $\large \bar{x}$ es la media.
 
-- La **desviación** $\large x_i-\bar{x}$ indica cuánto se aparta el dato de la media y en qué dirección. Por ejemplo, si la media es 10, el valor 8 tiene desviación **−2** y está a una distancia de **2**.
+- La **desviación** $\large x_i-\bar{x}$ indica cuánto se aparta el dato de la media y en qué dirección. Por ejemplo, si la `media es 10`, el valor 8 tiene desviación **−2** y está a una distancia de **2**.
 
 <br>
 
@@ -72,7 +75,7 @@ Si tuvieras que adivinar un valor de cada conjunto usando solo la media, elegir�
 El **rango** $\large R$ es la diferencia entre el máximo y el mínimo. Si durante una semana en el Valle Central de Costa Rica se registraron temperaturas entre 67 °F y 77 °F, obtenemos
 
 $$\LARGE
-R=x_{\max}-x_{\min}=77-67=\boxed{10\,^\circ\mathrm{F}}
+R = x_{\max} - x_{\min}= 77 - 67 = \boxed{10^\circ\mathrm{F}}
 $$
 
 El rango se calcula con rapidez, pero solo utiliza dos valores. Una semana con cinco días intermedios de 72 °F tendría el mismo rango que otra en la que todas las temperaturas fueran 67 °F o 77 °F.
@@ -99,15 +102,20 @@ $$
 
 La **desviación estándar muestral** $\large s$ es la raíz cuadrada de la varianza muestral. Al extraer la raíz recuperamos las unidades originales.
 
-$$\LARGE
-s=\sqrt{s^2}=\sqrt{\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}}
+$$\LARGE s = \sqrt{s^2} = \sqrt{\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}}
 $$
 
 Una desviación estándar pequeña indica concentración alrededor de la media en comparación con otra serie de la misma escala. Si todos los datos son iguales, la desviación estándar es **cero**.
 
+---
+
 ![Tres curvas normales centradas en cero. La azul es alta y estrecha, la verde tiene anchura intermedia y la roja es baja y ancha.](./figuras/02_distribuciones_normales.png)
 
 En estas tres distribuciones normales, la media poblacional $\large \mu$ vale 0. La curva **azul continua** tiene desviación estándar poblacional $\large \sigma=1$, la **verde discontinua** tiene $\large \sigma=2$ y la **roja de raya y punto** tiene $\large \sigma=3$. Las tres encierran la misma área total, igual a 1. Al aumentar la dispersión, esa área se reparte sobre un intervalo más amplio y el pico baja.
+
+---
+
+<br>
 
 > [!TIP]
 > **Prueba mental.** Suma 10 a cada dato de una serie. La media aumenta en 10 y cada dato se desplaza con ella. Las desviaciones se conservan, al igual que el rango, la varianza y la desviación estándar.
@@ -154,13 +162,17 @@ Cuando dos series tienen rangos iguales, compara también sus desviaciones está
 
 Trabajemos con la muestra **8, 10 y 12**. Su rango es $\large 12-8=4$.
 
-**Paso 1.** Calculamos la media.
+<br>
+
+**`Paso 1: Calculamos la media.`**
 
 $$\LARGE
 \bar{x}=\frac{8+10+12}{3}=10
 $$
 
-**Paso 2.** Restamos la media a cada valor y elevamos la diferencia al cuadrado.
+<br>
+
+**`Paso 2: Restamos la media a cada valor y elevamos la diferencia al cuadrado`**
 
 <br>
 
@@ -171,21 +183,32 @@ $$
 | 12 | +2 | 4 |
 | **Suma** | **0** | **8** |
 
-**Paso 3.** Sumamos la última columna. Obtenemos $\large 4+0+4=8$.
+<br>
 
-**Paso 4.** Dividimos entre los dos grados de libertad para obtener la **varianza muestral**.
+**`Paso 3: Sumamos la última columna`**.
+
+Obtenemos $\large 4 + 0 + 4 = 8$.
+
+<br>
+
+**`Paso 4: Dividimos entre los dos grados de libertad para obtener la "varianza muestral"`**.
 
 $$\LARGE
 s^2=\frac{8}{3-1}=\boxed{4}
 $$
 
-**Paso 5.** Extraemos la raíz cuadrada para obtener la **desviación estándar muestral**.
+<br>
+
+**`Paso 5: Extraemos la raíz cuadrada para obtener la "desviación estándar muestral"`**
 
 $$\LARGE
 s=\sqrt{4}=\boxed{2}
 $$
 
-Si esos mismos tres datos fueran la población completa, la varianza sería $\large 8/3$ y la desviación estándar sería $\large \sqrt{8/3}\approx 1{,}63$. La diferencia procede del divisor elegido.
+>Si esos mismos tres datos fueran la población completa:
+>
+>- La varianza sería $\large 8/3$
+>- La desviación estándar sería $\large \sqrt{8/3}\approx 1{,}63$.
 
 <br>
 
@@ -198,10 +221,16 @@ Si esos mismos tres datos fueran la población completa, la varianza sería $\la
 | A | 66 °F | 3 °F |
 | B | 64 °F | 16 °F |
 
-Las medias difieren en apenas **2 °F**. Sin embargo, la desviación estándar de B es aproximadamente **5,33 veces** la de A. Las temperaturas de B están mucho más dispersas alrededor de su propia media.
+Las medias difieren en apenas **2 °F**. Sin embargo:
+
+- La desviación estándar de B es aproximadamente **5,33 veces** la de A.
+
+- Las temperaturas de B están mucho más dispersas alrededor de su propia media.
 
 > [!IMPORTANT]
-> La `media de 66 °F` representa mejor un día típico de la **ciudad A** en el sentido de que sus temperaturas se concentran más cerca de ella. Los 16 °F de B describen variabilidad observada. Para evaluar un pronóstico necesitamos comparar las predicciones con las temperaturas que efectivamente se registraron.
+> La `media de 66 °F` representa mejor un día típico de la **ciudad A** en el sentido de que sus temperaturas se concentran más cerca de ella. Los 16 °F de la ciudad B describen variabilidad observada.
+>
+>Para evaluar un pronóstico necesitamos comparar las predicciones con las temperaturas que efectivamente se registraron.
 
 <br>
 
@@ -218,7 +247,9 @@ from statistics import mean, variance, stdev, pvariance, pstdev
 datos = [8, 10, 12]
 
 print("Media y rango:", mean(datos), max(datos) - min(datos))
+
 print("Varianza y desviación muestrales:", variance(datos), stdev(datos))
+
 print(
     "Varianza y desviación poblacionales:",
     round(pvariance(datos), 2),
@@ -237,7 +268,9 @@ Varianza y desviación muestrales: 4 2.0
 Varianza y desviación poblacionales: 2.67 1.63
 ```
 
-`variance()` y `stdev()` emplean el divisor $\large n-1$. Las funciones `pvariance()` y `pstdev()` tratan la lista como población completa. El redondeo se aplica únicamente al mostrar los resultados.
+- Las funciones `variance()` y `stdev()` emplean el divisor $\large n-1$.
+
+- Las funciones `pvariance()` y `pstdev()` tratan la lista como población completa.
 
 </details>
 
@@ -260,11 +293,11 @@ Se realizan cinco pruebas de tiempo de operación en cada uno de dos relés bajo
 
 - Ambos relés tienen la misma `media de 50 ms` y el mismo `rango de 4 ms`.
 
-- En A, tres mediciones coinciden con la media. En B, cuatro mediciones están en los extremos.
+- En el `relé A`, tres mediciones coinciden con la media. En el `relé B`, cuatro mediciones están en los extremos.
 
-- La desviación estándar permite detectar esa diferencia. En A es de **1,41 ms** y en B, de **2,00 ms**.
+- La desviación estándar permite detectar esa diferencia. En el `relé A` es de **1,41 ms** y en el `relé B`, de **2,00 ms**.
 
-- El relé A mostró mayor repetibilidad en estas pruebas. Para evaluar el cumplimiento de una especificación también necesitaríamos conocer el tiempo de operación esperado y su tolerancia.
+- El `relé A` mostró mayor repetibilidad en estas pruebas. Para evaluar el cumplimiento de una especificación también necesitaríamos conocer el tiempo de operación esperado y su tolerancia.
 
 <br>
 
@@ -311,7 +344,7 @@ Intenta resolver estas preguntas sin consultar las secciones anteriores.
 
 2. Con 8, 14 y 20, el rango se duplica a **12**. Cada desviación se duplica y su cuadrado se multiplica por cuatro. La varianza pasa a **36** y la desviación estándar a **6**.
 
-3. La media y los extremos pueden coincidir aunque los valores interiores se distribuyan de otra manera. En el ejemplo, A concentra más mediciones en 50 ms y acumula menos desviación cuadrática que B.
+3. La media y los extremos pueden coincidir aunque los valores interiores se distribuyan de otra manera. En el ejemplo, el `relé A` concentra más mediciones en 50 ms y acumula menos desviación cuadrática que el `relé B`.
 
 </details>
 
