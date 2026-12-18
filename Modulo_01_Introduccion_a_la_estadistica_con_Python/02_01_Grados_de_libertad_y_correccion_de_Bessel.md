@@ -2,9 +2,16 @@
 
 **El poder de la estadística · Google | Módulo 1 · Estadística descriptiva | Milton Valle Lora**
 
-[Volver al índice del módulo](./README.md) · [Volver a Medidas de dispersión](./02_Medidas_de_dispersion.md)
+<br>
 
-**Lectura complementaria 02.01 · Ampliación del apartado 4.2**
+- [Volver al índice del módulo](./README.md)
+
+- [Volver a Medidas de dispersión](./02_Medidas_de_dispersion.md)
+
+<br>
+
+
+**Lectura complementaria · Ampliación del apartado 4.2 Varianza**
 
 > Tres mediciones dieron 8, 10 y 12. Para calcular la media dividimos entre 3. ¿Por qué, unos pasos después, dividimos entre 2 si seguimos usando las tres mediciones?
 
@@ -43,8 +50,6 @@ En el segundo caso, desconocemos la media del proceso y la estimamos con las tre
 
 Al terminar, podrás **reconstruir** una desviación oculta, **explicar** por qué la media muestral hace que la dispersión calculada parezca menor en promedio y **elegir** el divisor apropiado. También podrás comprobar la corrección de Bessel con nueve muestras y una calculadora.
 
-**Ruta de lectura.** Si es tu primer contacto con el tema, trabaja primero con las tarjetas del apartado 04 y la tabla del 06. La demostración algebraica y el código son desplegables. Puedes dejarlos para una segunda lectura.
-
 <br>
 
 ---
@@ -53,16 +58,16 @@ Al terminar, podrás **reconstruir** una desviación oculta, **explicar** por qu
 
 Una **población** es el conjunto o proceso que quieres conocer. Una **muestra** reúne las observaciones que tienes disponibles. Un **parámetro** describe la población. Un **estimador** es una regla que usa los datos de una muestra para aproximar un parámetro desconocido.
 
-| Símbolo | Cómo se lee | Qué representa |
-|---|---|---|
-| $n$ | Ene | Número de observaciones de la muestra |
-| $x_i$ | Equis subíndice i | Una observación individual |
-| $\mu$ | Mu | Media de la población |
-| $\bar{x}$ | Equis barra | Media de la muestra |
-| $\sigma^2$ | Sigma al cuadrado | Varianza de la población que queremos estimar |
-| $s^2$ | Ese al cuadrado | Varianza muestral corregida |
-| $s$ | Ese | Desviación estándar muestral |
-| $\sum$ | Sumatoria | Instrucción de sumar los términos indicados |
+| Símbolo | Qué representa |
+|---|---|
+| $n$ | Número de observaciones de la muestra |
+| $x_i$ | Una observación individual |
+| $\mu$ | Media de la población |
+| $\bar{x}$ | Media de la muestra |
+| $\sigma^2$ | Varianza de la población que queremos estimar |
+| $s^2$ | Varianza muestral corregida |
+| $s$ | Desviación estándar muestral |
+| $\sum$ | Instrucción de sumar los términos indicados |
 
 **¿Qué significa «en promedio»?** Imagina repetir el experimento muchas veces bajo las mismas condiciones. Cada vez recoges una muestra nueva del mismo tamaño y calculas una varianza. Si el promedio teórico de esas estimaciones coincide con la varianza poblacional, decimos que el estimador es **insesgado**. Una estimación individual aún puede quedar por encima o por debajo.
 
