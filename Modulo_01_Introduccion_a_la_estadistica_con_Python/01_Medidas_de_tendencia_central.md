@@ -26,7 +26,7 @@ Por ejemplo, tanto `7, 8, 9` como `1, 8, 15` tienen media y mediana iguales a **
 
 ## 02 — Objetivos de aprendizaje
 
-- **Calcular** las tres medidas de tentencia central.
+- **Calcular** las tres medidas de tendencia central.
 
 - **Explicar** cómo influye un valor extremo.
 
