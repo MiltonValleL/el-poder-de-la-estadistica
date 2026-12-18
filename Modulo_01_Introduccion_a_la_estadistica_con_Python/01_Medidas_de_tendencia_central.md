@@ -226,7 +226,7 @@ Intenta resolver estas preguntas sin consultar las secciones anteriores.
 
 1. Al ordenar obtenemos 4, 4, 8, 12, 32. La `media` es 60 / 5 = **12**, la `mediana` es **8** y la `moda` es **4**.
 
-2. La suma aumenta en 60. La **media** aumenta en 60 / 5 = **12** y llega a **24**. La posición central y las frecuencias permanecen iguales.
+2. La suma aumenta en 60. La **media** aumenta y llega a **24**. La posición central y las frecuencias permanecen iguales.
 
 3. La categoría con **40 votos** es la moda. Representa el 40 %, por lo que carece de mayoría absoluta.
 
