@@ -31,7 +31,11 @@ Si tuvieras que adivinar un valor de cada conjunto usando solo la media, elegir�
 
 ## 02 — Objetivos de aprendizaje
 
-- Al terminar, podrás **calcular** las tres medidas de dispersión, **distinguir** las fórmulas muestrales de las poblacionales y **explicar** qué revela la variabilidad cuando dos medias son parecidas.
+- **Calcular** las tres medidas de dispersión.
+
+- **Distinguir** las fórmulas muestrales de las poblacionales.
+
+- **Explicar** qué revela la variabilidad cuando dos medias son parecidas.
 
 <br>
 
