@@ -38,7 +38,9 @@ Por ejemplo, tanto `7, 8, 9` como `1, 8, 15` tienen media y mediana iguales a **
 
 ## 03 — Conocimientos previos
 
-En el ejemplo de las viviendas, cada casa es una **observación** y su precio es una **variable cuantitativa**. En una encuesta, la valoración del servicio es una **variable categórica**. La **frecuencia** indica cuántas veces aparece cada valor o categoría.
+- En el ejemplo de las viviendas, cada casa es una **observación** y su precio es una **variable cuantitativa**.
+
+- En una encuesta, la valoración del servicio es una **variable categórica**. La **frecuencia** indica cuántas veces aparece cada valor o categoría.
 
 <br>
 
@@ -56,7 +58,7 @@ En el ejemplo de las viviendas, cada casa es una **observación** y su precio es
 
 ### 4.1 — Media aritmética
 
-La **media** incorpora la magnitud de cada observación. Si $x_i$ representa cada valor y $n$ es la cantidad de datos, la media muestral es
+La **media** incorpora la magnitud de cada observación. Si $\large x_i$ representa cada valor y $\large n$ es la cantidad de datos, la media muestral es
 
 $$\LARGE
 \bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i
@@ -71,23 +73,25 @@ Cuatro de los cinco valores están por debajo de 20. El **70** eleva la media po
 
 La **mediana** depende de la posición de los datos ordenados. Al menos la mitad de las observaciones son menores o iguales a ella y al menos la mitad son mayores o iguales. Esta definición también funciona cuando hay empates.
 
+<br>
+
 | Cantidad | Datos ordenados con el centro destacado | Mediana |
 |---|---|---|
 | Impar | 5, 7, **8**, 10, 70 | **8** |
 | Par, al agregar 4 | 4, 5, **7**, **8**, 10, 70 | **(7 + 8) / 2 = 7,5** |
 
-Si $x_{(k)}$ es el dato que ocupa la posición $k$ al ordenar de menor a mayor, empezando en 1, entonces
+Si $\large x_{(k)}$ es el dato que ocupa la posición $\large k$ al ordenar de menor a mayor, empezando en 1, entonces
 
 $$\LARGE
 \mathrm{Mediana}=
 \begin{cases}
 x_{((n+1)/2)} & \text{si } n \text{ es impar} \\
-\dfrac{x_{(n/2)}+x_{(n/2+1)}}{2} & \text{si } n \text{ es par}
+\dfrac{x_{(n/2)} + x_{(n/2+1)}}{2} & \text{si } n \text{ es par}
 \end{cases}
 $$
 
 > [!TIP]
-> **Prueba mental.** Sustituye 70 por 700 en la lista de cinco datos. La media pasa de **20 a 146**. La mediana sigue en **8** porque el tercer dato conserva su posición. Así se entiende la resistencia de la mediana a los valores extremos.
+> **Prueba mental.** Sustituye 70 por 700 en la lista de cinco datos. La media pasa de **20** a **146**. La mediana sigue en **8** porque el tercer dato conserva su posición. Así se entiende la resistencia de la mediana a los valores extremos.
 
 <br>
 
@@ -101,7 +105,6 @@ La **moda** es el valor o categoría de mayor frecuencia. Siguiendo la convenci�
 | 1, 3, 3, 5, 7 | 2 | Una moda, **3** |
 | 1, 2, 2, 4, 4 | 2 | Dos modas, **2 y 4** |
 
-En la encuesta del video, las opciones son *mala*, *mediocre*, *buena* y *excelente*. La barra más alta corresponde a **mala**. Esa es la moda. Para saber si más del 50 % eligió esa respuesta, también necesitaríamos conocer las frecuencias.
 
 <br>
 
@@ -130,14 +133,14 @@ flowchart TD
 
 Nueve casas cuestan **100 000 USD** cada una y una cuesta **1 000 000 USD**. El precio total es de **1 900 000 USD**.
 
-$$
+$$\LARGE
 \bar{x}=\frac{9(100\,000)+1\,000\,000}{10}=\boxed{190\,000\text{ USD}}
 $$
 
 Al ordenar los diez precios, las posiciones **5 y 6** corresponden a casas de 100 000 USD. La **mediana** es **100 000 USD**. Ese precio también es la **moda** porque aparece nueve veces.
 
 > [!IMPORTANT]
-> **Para orientar a un comprador**, comunicaría la mediana de 100 000 USD y añadiría que nueve de las diez casas visitadas tienen ese precio. **Para repartir el costo total** entre diez socios a partes iguales, usaría la media de 190 000 USD. Ambas cifras describen las mismas diez viviendas.
+> **Para orientar a un comprador**, comunicaría la `mediana de 100 000 USD` y añadiría que nueve de las diez casas visitadas tienen ese precio. **Para repartir el costo total** entre diez socios a partes iguales, usaría la `media de 190 000 USD`. Ambas cifras describen las mismas diez viviendas.
 
 <br>
 
@@ -146,7 +149,7 @@ Al ordenar los diez precios, las posiciones **5 y 6** corresponden a casas de 10
 ## 07 — Cálculo con Python · Comprobación opcional
 
 <details>
-<summary>Verificar los resultados con la biblioteca estándar de Python</summary>
+<summary><span style='color:crimson'>Verificar los resultados con la biblioteca estándar de Python</span></summary>
 
 ```python
 from statistics import mean, median, multimode
@@ -167,15 +170,19 @@ Si todos los valores son distintos, `multimode()` devuelve todos porque empatan 
 
 </details>
 
-<br>
+<br><br>
 
 ---
 
 ## 08 — Aplicaciones prácticas · Sistemas eléctricos
 
-**Ejemplo complementario.** Cinco interrupciones de servicio duraron 5, 7, 8, 10 y 70 minutos. Para describir el evento típico, informa la **mediana de 8 minutos**. Para recuperar el tiempo acumulado, multiplica la **media de 20 minutos** por los cinco eventos. Obtienes **100 minutos**.
+**Ejemplo complementario:** Cinco interrupciones del servicio eléctrico duraron 5, 7, 8, 10 y 70 minutos.
 
-El evento de 70 minutos merece una revisión propia. Si lo eliminaras por ser extremo, perderías el 70 % del tiempo acumulado.
+- Para describir el evento típico, informa la `mediana de 8 minutos`.
+
+- Para recuperar el tiempo acumulado, multiplica la `media de 20 minutos` por los cinco eventos. Obtienes **100 minutos**.
+
+- El evento de 70 minutos merece una revisión propia. Si lo eliminaras por ser extremo, perderías el 70 % del tiempo acumulado.
 
 <br>
 
@@ -185,10 +192,10 @@ El evento de 70 minutos merece una revisión propia. Si lo eliminaras por ser ex
 
 | Error | Cómo evitarlo |
 |---|---|
-| Buscar la posición central en el orden de llegada | Ordena los valores antes de calcular la mediana. |
-| Elegir el número más grande como moda | Compara las frecuencias de aparición. |
-| Interpretar cualquier promedio como un caso típico | Contrasta media y mediana e inspecciona la distribución. |
-| Descartar automáticamente un valor extremo | Verifica su origen y determina si representa un evento real. |
+| `Buscar la posición central en el orden de llegada` | Ordena los valores antes de calcular la mediana. |
+| `Elegir el número más grande como moda` | Compara las frecuencias de aparición. |
+| `Interpretar cualquier promedio como un caso típico` | Contrasta media y mediana e inspecciona la distribución. |
+| `Descartar automáticamente un valor extremo` | Verifica su origen y determina si representa un evento real. |
 
 <br>
 
@@ -196,19 +203,31 @@ El evento de 70 minutos merece una revisión propia. Si lo eliminaras por ser ex
 
 ## 10 — Ideas clave y repaso activo
 
-**Media → magnitud · Mediana → posición · Moda → frecuencia**
+- `Media` → magnitud
+
+- `Mediana` → posición
+
+- `Moda` → frecuencia
+
+---
 
 Intenta resolver estas preguntas sin consultar las secciones anteriores.
 
-1. Para **12, 4, 4, 8, 32**, ¿cuáles son las tres medidas?
+1. Para los valores **12, 4, 4, 8, 32**, ¿cuáles son las tres medidas que hemos aprendido?
+
 2. Si 32 cambia a 92, ¿qué medida cambia y cuánto?
+
 3. Una valoración recibe 40 de 100 votos y las otras dos reciben 35 y 25. ¿Cuál es la moda? ¿Hay mayoría absoluta?
 
-<details>
-<summary>Comprobar respuestas y razonamiento</summary>
+<br>
 
-1. Al ordenar obtenemos 4, 4, 8, 12, 32. La **media** es 60 / 5 = **12**, la **mediana** es **8** y la **moda** es **4**.
+<details>
+<summary><span style='color:crimson'>Comprobar respuestas y razonamiento</span></summary>
+
+1. Al ordenar obtenemos 4, 4, 8, 12, 32. La `media` es 60 / 5 = **12**, la `mediana` es **8** y la `moda` es **4**.
+
 2. La suma aumenta en 60. La **media** aumenta en 60 / 5 = **12** y llega a **24**. La posición central y las frecuencias permanecen iguales.
+
 3. La categoría con **40 votos** es la moda. Representa el 40 %, por lo que carece de mayoría absoluta.
 
 </details>
