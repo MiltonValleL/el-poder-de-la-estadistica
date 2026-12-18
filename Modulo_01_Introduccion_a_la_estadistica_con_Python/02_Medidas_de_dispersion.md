@@ -79,7 +79,7 @@ $$\LARGE
 s^2=\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}
 $$
 
-**¿Por qué dividimos entre $n-1$?** Al calcular la media con los mismos datos, las desviaciones quedan sujetas a una condición. Si las dos primeras son −2 y 0 y solo hay tres datos, la última debe ser +2 para que sumen cero. Quedan $n-1$ desviaciones libres. Dividir entre esa cantidad corrige la tendencia a subestimar la varianza poblacional.
+**¿Por qué dividimos entre $\large n-1$?**  [(Revisar lectura complementaria)](./02_01_Grados_de_libertad_y_correccion_de_Bessel.md)
 
 <br>
 
