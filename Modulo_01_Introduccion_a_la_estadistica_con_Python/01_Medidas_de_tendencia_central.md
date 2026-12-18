@@ -1,4 +1,4 @@
-# Medidas de tendencia central — Media, mediana y moda
+# Medidas de Tendencia Central (*media, mediana y moda*)
 
 **El poder de la estadística · Google | Módulo 1 · Estadística descriptiva | Milton Valle Lora**
 
@@ -149,7 +149,7 @@ Al ordenar los diez precios, las posiciones **5 y 6** corresponden a casas de 10
 ## 07 — Cálculo con Python · Comprobación opcional
 
 <details>
-<summary><span style='color:crimson'>Verificar los resultados con la biblioteca estándar de Python</span></summary>
+<summary>🔵 <strong>Verificar los resultados con la biblioteca estándar de Python</strong></summary>
 
 ```python
 from statistics import mean, median, multimode
@@ -222,7 +222,7 @@ Intenta resolver estas preguntas sin consultar las secciones anteriores.
 <br>
 
 <details>
-<summary><span style='color:crimson'>Comprobar respuestas y razonamiento</span></summary>
+<summary>🟢 <strong>Comprobar respuestas y razonamiento</strong></summary>
 
 1. Al ordenar obtenemos 4, 4, 8, 12, 32. La `media` es 60 / 5 = **12**, la `mediana` es **8** y la `moda` es **4**.
 
