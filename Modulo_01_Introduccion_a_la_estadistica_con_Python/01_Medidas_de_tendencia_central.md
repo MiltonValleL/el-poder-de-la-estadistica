@@ -26,7 +26,11 @@ Por ejemplo, tanto `7, 8, 9` como `1, 8, 15` tienen media y mediana iguales a **
 
 ## 02 — Objetivos de aprendizaje
 
-Al terminar, podrás **calcular** las tres medidas, **explicar** cómo influye un valor extremo y **justificar** qué medida comunicar según la pregunta del análisis.
+- **Calcular** las tres medidas de tentencia central.
+
+- **Explicar** cómo influye un valor extremo.
+
+- **Justificar** qué medida comunicar según la pregunta del análisis.
 
 <br>
 
