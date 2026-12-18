@@ -8,7 +8,7 @@
 
 <br>
 
-> En marzo, dos ciudades registraron temperaturas medias de 66 °F y 64 °F. ¿En cuál de ellas describe mejor la media la temperatura de un día cualquiera?
+> En marzo, dos ciudades registraron temperaturas medias de 66 °F y 64 °F. ¿En cuál de ellas describe mejor la temperatura media de un día cualquiera?
 
 <br>
 
@@ -31,7 +31,7 @@ Si tuvieras que adivinar un valor de cada conjunto usando solo la media, elegir�
 
 ## 02 — Objetivos de aprendizaje
 
-Al terminar, podrás **calcular** las tres medidas de dispersión, **distinguir** las fórmulas muestrales de las poblacionales y **explicar** qué revela la variabilidad cuando dos medias son parecidas.
+- Al terminar, podrás **calcular** las tres medidas de dispersión, **distinguir** las fórmulas muestrales de las poblacionales y **explicar** qué revela la variabilidad cuando dos medias son parecidas.
 
 <br>
 
@@ -41,7 +41,7 @@ Al terminar, podrás **calcular** las tres medidas de dispersión, **distinguir*
 
 Una **población** reúne todos los casos que quieres estudiar. Una **muestra** es un subconjunto que utilizas para aprender sobre esa población. La pregunta del análisis determina cuál de las dos estás describiendo.
 
-En una muestra de $n$ observaciones, $x_i$ representa el dato que ocupa la posición $i$ y $\bar{x}$ es la media. La **desviación** $x_i-\bar{x}$ indica cuánto se aparta el dato de la media y en qué dirección. Por ejemplo, si la media es 10, el valor 8 tiene desviación **−2** y está a una distancia de **2**.
+En una muestra de $\large n$ observaciones, $\large x_i$ representa el dato que ocupa la posición $\large i$ y $\large \bar{x}$ es la media. La **desviación** $\large x_i-\bar{x}$ indica cuánto se aparta el dato de la media y en qué dirección. Por ejemplo, si la media es 10, el valor 8 tiene desviación **−2** y está a una distancia de **2**.
 
 <br>
 
