@@ -1,4 +1,4 @@
-# Medidas de dispersión — Rango, varianza y desviación estándar
+# Medidas de Dispersión (*rango, varianza y desviación estándar*)
 
 **El poder de la estadística · Google | Módulo 1 · Estadística descriptiva | Milton Valle Lora**
 
@@ -8,7 +8,7 @@
 
 <br>
 
-> En marzo, dos ciudades registraron temperaturas medias de 66 °F y 64 °F. ¿En cuál de ellas describe mejor la temperatura media de un día cualquiera?
+> En marzo, dos ciudades registraron temperaturas medias de 66 °F y 64 °F. ¿En cuál de ellas representa mejor la media mensual la temperatura de un día cualquiera?
 
 <br>
 
@@ -17,6 +17,8 @@
 ## 01 — Introducción y contexto
 
 La [lección anterior](./01_Medidas_de_tendencia_central.md) nos ayudó a localizar el **centro** de los datos. Ahora queremos saber cuánto se separan los valores entre sí y respecto de ese centro. Esa variabilidad se llama **dispersión**.
+
+<br>
 
 | Conjunto | Valores | Suma | Media | Distancias a la media |
 |---|---|---:|---:|---|
@@ -43,9 +45,13 @@ Si tuvieras que adivinar un valor de cada conjunto usando solo la media, elegir�
 
 ## 03 — Conocimientos previos
 
-Una **población** reúne todos los casos que quieres estudiar. Una **muestra** es un subconjunto que utilizas para aprender sobre esa población. La pregunta del análisis determina cuál de las dos estás describiendo.
+- Una **población** reúne todos los casos que quieres estudiar.
 
-En una muestra de $\large n$ observaciones, $\large x_i$ representa el dato que ocupa la posición $\large i$ y $\large \bar{x}$ es la media. La **desviación** $\large x_i-\bar{x}$ indica cuánto se aparta el dato de la media y en qué dirección. Por ejemplo, si la media es 10, el valor 8 tiene desviación **−2** y está a una distancia de **2**.
+- Una **muestra** es un subconjunto que utilizas para aprender sobre esa población. La pregunta del análisis determina cuál de las dos estás describiendo.
+
+- En una muestra de $\large n$ observaciones, $\large x_i$ representa el dato que ocupa la posición $\large i$ y $\large \bar{x}$ es la media.
+
+- La **desviación** $\large x_i-\bar{x}$ indica cuánto se aparta el dato de la media y en qué dirección. Por ejemplo, si la media es 10, el valor 8 tiene desviación **−2** y está a una distancia de **2**.
 
 <br>
 
@@ -63,7 +69,7 @@ En una muestra de $\large n$ observaciones, $\large x_i$ representa el dato que 
 
 ### 4.1 — Rango
 
-El **rango** $R$ es la diferencia entre el máximo y el mínimo. Si durante una semana en el Valle Central de Costa Rica se registraron temperaturas entre 67 °F y 77 °F, obtenemos
+El **rango** $\large R$ es la diferencia entre el máximo y el mínimo. Si durante una semana en el Valle Central de Costa Rica se registraron temperaturas entre 67 °F y 77 °F, obtenemos
 
 $$\LARGE
 R=x_{\max}-x_{\min}=77-67=\boxed{10\,^\circ\mathrm{F}}
@@ -77,19 +83,21 @@ El rango se calcula con rapidez, pero solo utiliza dos valores. Una semana con c
 
 Las desviaciones con signo suman cero. Si queremos medir cuánto se alejan los datos de la media, podemos **elevar cada desviación al cuadrado** antes de sumarlas. Así evitamos que se cancelen y damos más peso a las desviaciones grandes.
 
-El símbolo $\sum$ indica que sumamos un término por cada observación. Para estimar la varianza poblacional a partir de una muestra aleatoria independiente de al menos dos datos, usamos la **varianza muestral** $s^2$.
+El símbolo $\large \sum$ indica que sumamos un término por cada observación. Para estimar la varianza poblacional a partir de una muestra aleatoria independiente de al menos dos datos, usamos la **varianza muestral** $\large s^2$.
 
 $$\LARGE
 s^2=\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}
 $$
 
-**¿Por qué dividimos entre $\large n-1$?**  [(Revisar lectura complementaria)](./02_01_Grados_de_libertad_y_correccion_de_Bessel.md)
+**¿Por qué dividimos entre $\large n-1$?**
+
+🟣 [Profundizar en los grados de libertad y la corrección de Bessel](./02_01_Grados_de_libertad_y_correccion_de_Bessel.md)
 
 <br>
 
 ### 4.3 — Desviación estándar
 
-La **desviación estándar muestral** $s$ es la raíz cuadrada de la varianza muestral. Al extraer la raíz recuperamos las unidades originales.
+La **desviación estándar muestral** $\large s$ es la raíz cuadrada de la varianza muestral. Al extraer la raíz recuperamos las unidades originales.
 
 $$\LARGE
 s=\sqrt{s^2}=\sqrt{\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}}
@@ -99,7 +107,7 @@ Una desviación estándar pequeña indica concentración alrededor de la media e
 
 ![Tres curvas normales centradas en cero. La azul es alta y estrecha, la verde tiene anchura intermedia y la roja es baja y ancha.](./figuras/02_distribuciones_normales.png)
 
-En estas tres distribuciones normales, la media poblacional $\mu$ vale 0. La curva **azul continua** tiene desviación estándar poblacional $\sigma=1$, la **verde discontinua** tiene $\sigma=2$ y la **roja de raya y punto** tiene $\sigma=3$. Las tres encierran la misma área total, igual a 1. Al aumentar la dispersión, esa área se reparte sobre un intervalo más amplio y el pico baja.
+En estas tres distribuciones normales, la media poblacional $\large \mu$ vale 0. La curva **azul continua** tiene desviación estándar poblacional $\large \sigma=1$, la **verde discontinua** tiene $\large \sigma=2$ y la **roja de raya y punto** tiene $\large \sigma=3$. Las tres encierran la misma área total, igual a 1. Al aumentar la dispersión, esa área se reparte sobre un intervalo más amplio y el pico baja.
 
 > [!TIP]
 > **Prueba mental.** Suma 10 a cada dato de una serie. La media aumenta en 10 y cada dato se desplaza con ella. Las desviaciones se conservan, al igual que el rango, la varianza y la desviación estándar.
@@ -108,9 +116,9 @@ En estas tres distribuciones normales, la media poblacional $\mu$ vale 0. La cur
 
 ### 4.4 — Población y muestra
 
-Si dispones de los $N$ valores de la población de interés, calcula su media $\mu$ y divide la suma de cuadrados entre $N$. La varianza poblacional se representa con $\sigma^2$.
+Si dispones de los $\large N$ valores de la población de interés, calcula su media $\large \mu$ y divide la suma de cuadrados entre $\large N$. La varianza poblacional se representa con $\large \sigma^2$.
 
-$$
+$$\LARGE
 \sigma^2=\frac{1}{N}\sum_{i=1}^{N}(x_i-\mu)^2
 \qquad
 \sigma=\sqrt{\sigma^2}
@@ -125,6 +133,8 @@ Por ejemplo, las temperaturas de todos los días de un marzo concreto constituye
 ## 05 — ¿Qué medida conviene elegir y por qué?
 
 **Elige la medida según la pregunta y las unidades en que necesitas comunicar el resultado.**
+
+<br>
 
 | Si necesitas… | Conviene usar | Ten en cuenta |
 |---|---|---|
@@ -142,28 +152,30 @@ Cuando dos series tienen rangos iguales, compara también sus desviaciones está
 
 ### 6.1 — Cálculo muestral en cinco pasos
 
-Trabajemos con la muestra **8, 10 y 12**. Su rango es $12-8=4$.
+Trabajemos con la muestra **8, 10 y 12**. Su rango es $\large 12-8=4$.
 
 **Paso 1.** Calculamos la media.
 
-$$
+$$\LARGE
 \bar{x}=\frac{8+10+12}{3}=10
 $$
 
 **Paso 2.** Restamos la media a cada valor y elevamos la diferencia al cuadrado.
 
-| Dato $x_i$ | Desviación $x_i-\bar{x}$ | Cuadrado $(x_i-\bar{x})^2$ |
+<br>
+
+| Dato $\large x_i$ | Desviación $\large x_i-\bar{x}$ | Cuadrado $\large (x_i-\bar{x})^2$ |
 |---:|---:|---:|
 | 8 | −2 | 4 |
 | 10 | 0 | 0 |
 | 12 | +2 | 4 |
 | **Suma** | **0** | **8** |
 
-**Paso 3.** Sumamos la última columna. Obtenemos $4+0+4=8$.
+**Paso 3.** Sumamos la última columna. Obtenemos $\large 4+0+4=8$.
 
 **Paso 4.** Dividimos entre los dos grados de libertad para obtener la **varianza muestral**.
 
-$$
+$$\LARGE
 s^2=\frac{8}{3-1}=\boxed{4}
 $$
 
@@ -173,11 +185,13 @@ $$\LARGE
 s=\sqrt{4}=\boxed{2}
 $$
 
-Si esos mismos tres datos fueran la población completa, la varianza sería $8/3$ y la desviación estándar sería $\sqrt{8/3}\approx 1{,}63$. La diferencia procede del divisor elegido.
+Si esos mismos tres datos fueran la población completa, la varianza sería $\large 8/3$ y la desviación estándar sería $\large \sqrt{8/3}\approx 1{,}63$. La diferencia procede del divisor elegido.
 
 <br>
 
 ### 6.2 — Interpretación de las temperaturas de marzo
+
+<br>
 
 | Ciudad | Temperatura media | Desviación estándar |
 |---|---:|---:|
@@ -187,7 +201,7 @@ Si esos mismos tres datos fueran la población completa, la varianza sería $8/3
 Las medias difieren en apenas **2 °F**. Sin embargo, la desviación estándar de B es aproximadamente **5,33 veces** la de A. Las temperaturas de B están mucho más dispersas alrededor de su propia media.
 
 > [!IMPORTANT]
-> **La media describe mejor un día típico de la ciudad A** en el sentido de que sus temperaturas se concentran más cerca de ella. Los 16 °F de B describen variabilidad observada. Para evaluar un pronóstico necesitamos comparar las predicciones con las temperaturas que efectivamente se registraron.
+> La `media de 66 °F` representa mejor un día típico de la **ciudad A** en el sentido de que sus temperaturas se concentran más cerca de ella. Los 16 °F de B describen variabilidad observada. Para evaluar un pronóstico necesitamos comparar las predicciones con las temperaturas que efectivamente se registraron.
 
 <br>
 
@@ -196,7 +210,7 @@ Las medias difieren en apenas **2 °F**. Sin embargo, la desviación estándar d
 ## 07 — Cálculo con Python · Comprobación opcional
 
 <details>
-<summary>Verificar los resultados con la biblioteca estándar de Python</summary>
+<summary>🔵 <strong>Verificar los resultados con la biblioteca estándar de Python</strong></summary>
 
 ```python
 from statistics import mean, variance, stdev, pvariance, pstdev
@@ -223,26 +237,34 @@ Varianza y desviación muestrales: 4 2.0
 Varianza y desviación poblacionales: 2.67 1.63
 ```
 
-`variance()` y `stdev()` emplean el divisor $n-1$. Las funciones `pvariance()` y `pstdev()` tratan la lista como población completa. El redondeo se aplica únicamente al mostrar los resultados.
+`variance()` y `stdev()` emplean el divisor $\large n-1$. Las funciones `pvariance()` y `pstdev()` tratan la lista como población completa. El redondeo se aplica únicamente al mostrar los resultados.
 
 </details>
 
-<br>
+<br><br>
 
 ---
 
 ## 08 — Aplicaciones prácticas · Sistemas eléctricos
 
-**Ejemplo complementario.** Se realizan cinco pruebas de tiempo de operación en cada uno de dos relés bajo las mismas condiciones. Para describir estas pruebas como muestras, usamos la desviación estándar muestral.
+**Ejemplo complementario**
+
+Se realizan cinco pruebas de tiempo de operación en cada uno de dos relés bajo las mismas condiciones. Para describir estas pruebas como muestras, usamos la desviación estándar muestral.
+
+<br>
 
 | Relé | Tiempos de operación (ms) | Media | Rango | Desviación estándar |
 |---|---|---:|---:|---:|
 | A | 48, 50, 50, 50, 52 | 50 ms | 4 ms | 1,41 ms |
 | B | 48, 48, 50, 52, 52 | 50 ms | 4 ms | 2,00 ms |
 
-Ambos relés tienen **la misma media y el mismo rango**. En A, tres mediciones coinciden con la media. En B, cuatro mediciones están en los extremos. La desviación estándar permite detectar esa diferencia.
+- Ambos relés tienen la misma `media de 50 ms` y el mismo `rango de 4 ms`.
 
-El relé A mostró mayor repetibilidad en estas pruebas. Para evaluar el cumplimiento de una especificación también necesitaríamos conocer el tiempo de operación esperado y su tolerancia.
+- En A, tres mediciones coinciden con la media. En B, cuatro mediciones están en los extremos.
+
+- La desviación estándar permite detectar esa diferencia. En A es de **1,41 ms** y en B, de **2,00 ms**.
+
+- El relé A mostró mayor repetibilidad en estas pruebas. Para evaluar el cumplimiento de una especificación también necesitaríamos conocer el tiempo de operación esperado y su tolerancia.
 
 <br>
 
@@ -252,11 +274,11 @@ El relé A mostró mayor repetibilidad en estas pruebas. Para evaluar el cumplim
 
 | Error | Cómo evitarlo |
 |---|---|
-| Concluir que dos series varían igual porque tienen la misma media | Compara sus medidas de dispersión. |
-| Usar el rango como descripción completa | Examina también los valores interiores. |
-| Confundir la desviación estándar con el promedio de distancias absolutas | Recuerda el orden de las operaciones. Eleva al cuadrado, suma, divide y extrae la raíz. |
-| Elegir el divisor según el tamaño de la lista | Identifica la población que quieres describir o estimar. |
-| Interpretar una desviación estándar como error máximo | Puede haber observaciones a más de una desviación estándar de la media. |
+| `Concluir que dos series varían igual porque tienen la misma media` | Compara sus medidas de dispersión. |
+| `Usar el rango como descripción completa` | Examina también los valores interiores. |
+| `Confundir la desviación estándar con el promedio de distancias absolutas` | Recuerda el orden de las operaciones. Eleva al cuadrado, suma, divide y extrae la raíz. |
+| `Elegir el divisor según el tamaño de la lista` | Identifica la población que quieres describir o estimar. |
+| `Interpretar una desviación estándar como error máximo` | Puede haber observaciones a más de una desviación estándar de la media. |
 
 <br>
 
@@ -264,19 +286,31 @@ El relé A mostró mayor repetibilidad en estas pruebas. Para evaluar el cumplim
 
 ## 10 — Ideas clave y repaso activo
 
-**Rango → extremos · Varianza → desviaciones cuadráticas · Desviación estándar → dispersión en las unidades originales**
+- `Rango` → distancia entre los extremos
+
+- `Varianza` → dispersión en unidades al cuadrado
+
+- `Desviación estándar` → dispersión en las unidades originales
+
+---
 
 Intenta resolver estas preguntas sin consultar las secciones anteriores.
 
 1. Para la muestra **4, 7 y 10**, calcula el rango, la varianza y la desviación estándar.
+
 2. Si duplicas cada dato, ¿qué ocurre con las tres medidas?
+
 3. Dos relés tienen la misma media y el mismo rango. ¿Cómo explicarías que uno tenga una desviación estándar menor?
 
+<br>
+
 <details>
-<summary>Comprobar respuestas y razonamiento</summary>
+<summary>🟢 <strong>Comprobar respuestas y razonamiento</strong></summary>
 
 1. La media es 7 y el rango es **6**. Las desviaciones son −3, 0 y 3. La suma de cuadrados es 18. Al dividir entre 2 obtenemos una varianza muestral de **9** y al extraer la raíz obtenemos una desviación estándar de **3**.
+
 2. Con 8, 14 y 20, el rango se duplica a **12**. Cada desviación se duplica y su cuadrado se multiplica por cuatro. La varianza pasa a **36** y la desviación estándar a **6**.
+
 3. La media y los extremos pueden coincidir aunque los valores interiores se distribuyan de otra manera. En el ejemplo, A concentra más mediciones en 50 ms y acumula menos desviación cuadrática que B.
 
 </details>

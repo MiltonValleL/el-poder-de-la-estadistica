@@ -1,4 +1,4 @@
-# Grados de libertad y corrección de Bessel — ¿Por qué dividimos entre n − 1?
+# Grados de Libertad y Corrección de Bessel (*¿por qué dividimos entre n − 1?*)
 
 **El poder de la estadística · Google | Módulo 1 · Estadística descriptiva | Milton Valle Lora**
 
@@ -10,8 +10,7 @@
 
 <br>
 
-
-**Lectura complementaria · Ampliación del apartado 4.2 Varianza**
+🟣 **Lectura complementaria · Ampliación del apartado 4.2 — Varianza**
 
 > Tres mediciones dieron 8, 10 y 12. Para calcular la media dividimos entre 3. ¿Por qué, unos pasos después, dividimos entre 2 si seguimos usando las tres mediciones?
 
@@ -23,6 +22,8 @@
 
 Imagina que tienes tres tarjetas con los números **8, 10 y 12**. Su media es 10. Escribe en el reverso de cada tarjeta cuánto le falta o le sobra respecto de la media.
 
+<br>
+
 | Tarjeta | Valor | Diferencia con respecto a 10 | Diferencia al cuadrado |
 |---|---:|---:|---:|
 | Primera | 8 | −2 | 4 |
@@ -32,15 +33,17 @@ Imagina que tienes tres tarjetas con los números **8, 10 y 12**. Su media es 10
 
 La última columna suma **8**. A partir de aquí podemos seguir dos caminos distintos.
 
+<br>
+
 | ¿Qué queremos saber? | Varianza | Desviación estándar |
 |---|---:|---:|
-| ¿Cuánta dispersión hay en estas tres tarjetas, consideradas como el conjunto completo? | $8/3\approx 2{,}67$ | $\sqrt{8/3}\approx 1{,}63$ |
-| ¿Qué varianza estimamos para el proceso del que obtuvimos estas tres mediciones independientes? | $8/2=4$ | $\sqrt{4}=2$ |
+| ¿Cuánta dispersión hay en estas tres tarjetas, consideradas como el conjunto completo? | $\large 8/3\approx 2{,}67$ | $\large \sqrt{8/3}\approx 1{,}63$ |
+| ¿Qué varianza estimamos para el proceso del que obtuvimos estas tres mediciones independientes? | $\large 8/2=4$ | $\large \sqrt{4}=2$ |
 
 En el segundo caso, desconocemos la media del proceso y la estimamos con las tres mediciones. Aquí entra en juego la **corrección de Bessel**.
 
 > [!IMPORTANT]
-> **El orden de las operaciones importa.** Dividimos la **suma de las desviaciones al cuadrado** entre $n-1$ para calcular la varianza muestral. Después extraemos la raíz cuadrada para obtener la desviación estándar muestral. Las tres tarjetas siguen en el cálculo.
+> **El orden de las operaciones importa.** Dividimos la **suma de las desviaciones al cuadrado** entre $\large n-1$ para calcular la varianza muestral. Después extraemos la raíz cuadrada para obtener la desviación estándar muestral. Las tres tarjetas siguen en el cálculo.
 
 <br>
 
@@ -48,7 +51,13 @@ En el segundo caso, desconocemos la media del proceso y la estimamos con las tre
 
 ## 02 — Objetivos de aprendizaje
 
-Al terminar, podrás **reconstruir** una desviación oculta, **explicar** por qué la media muestral hace que la dispersión calculada parezca menor en promedio y **elegir** el divisor apropiado. También podrás comprobar la corrección de Bessel con nueve muestras y una calculadora.
+- **Reconstruir** una desviación oculta usando las demás.
+
+- **Explicar** por qué al centrar los datos en su propia media se subestima la varianza poblacional si se divide entre el tamaño de la muestra.
+
+- **Elegir** el divisor según el objetivo del análisis.
+
+- **Comprobar** la corrección de Bessel con nueve muestras y una calculadora.
 
 <br>
 
@@ -56,22 +65,30 @@ Al terminar, podrás **reconstruir** una desviación oculta, **explicar** por qu
 
 ## 03 — Conocimientos previos
 
-Una **población** es el conjunto o proceso que quieres conocer. Una **muestra** reúne las observaciones que tienes disponibles. Un **parámetro** describe la población. Un **estimador** es una regla que usa los datos de una muestra para aproximar un parámetro desconocido.
+- Una **población** es el conjunto o proceso que quieres conocer.
+
+- Una **muestra** reúne las observaciones que tienes disponibles.
+
+- Un **parámetro** describe la población.
+
+- Un **estimador** es una regla que usa los datos de una muestra para aproximar un parámetro desconocido.
+
+<br>
 
 | Símbolo | Qué representa |
 |---|---|
-| $n$ | Número de observaciones de la muestra |
-| $x_i$ | Una observación individual |
-| $\mu$ | Media de la población |
-| $\bar{x}$ | Media de la muestra |
-| $\sigma^2$ | Varianza de la población que queremos estimar |
-| $s^2$ | Varianza muestral corregida |
-| $s$ | Desviación estándar muestral |
-| $\sum$ | Instrucción de sumar los términos indicados |
+| $\large n$ | Número de observaciones de la muestra |
+| $\large x_i$ | Una observación individual |
+| $\large \mu$ | Media de la población |
+| $\large \bar{x}$ | Media de la muestra |
+| $\large \sigma^2$ | Varianza de la población que queremos estimar |
+| $\large s^2$ | Varianza muestral corregida |
+| $\large s$ | Desviación estándar muestral |
+| $\large \sum$ | Instrucción de sumar los términos indicados |
 
-**¿Qué significa «en promedio»?** Imagina repetir el experimento muchas veces bajo las mismas condiciones. Cada vez recoges una muestra nueva del mismo tamaño y calculas una varianza. Si el promedio teórico de esas estimaciones coincide con la varianza poblacional, decimos que el estimador es **insesgado**. Una estimación individual aún puede quedar por encima o por debajo.
+- **¿Qué significa «en promedio»?** Imagina repetir el experimento muchas veces bajo las mismas condiciones. Cada vez recoges una muestra nueva del mismo tamaño y calculas una varianza. Si el promedio teórico de esas estimaciones coincide con la varianza poblacional, decimos que el estimador es **insesgado**. Una estimación individual aún puede quedar por encima o por debajo.
 
-En esta lectura suponemos que las observaciones se obtienen **independientemente de la misma distribución**, que tiene varianza finita. Para usar la corrección hacen falta al menos dos observaciones. Los datos pueden seguir distribuciones muy distintas de la normal.
+- En esta lectura suponemos que las observaciones se obtienen **independientemente de la misma distribución**, que tiene varianza finita. Para usar la corrección hacen falta al menos dos observaciones. Los datos pueden seguir distribuciones muy distintas de la normal.
 
 <br>
 
@@ -88,9 +105,9 @@ Vuelve a las tres tarjetas y colócalas con el reverso hacia arriba. Ves **−2*
 <br>
 
 <details>
-<summary>Descubrir la tercera desviación</summary>
+<summary>🟢 <strong>Descubrir la tercera desviación</strong></summary>
 
-> La suma de las tres desviaciones debe ser cero. Si llamamos $d$ al valor oculto, tenemos
+> La suma de las tres desviaciones debe ser cero. Si llamamos $\large d$ al valor oculto, tenemos
 >
 > $\displaystyle -2 + 0 + d = 0 \quad\Longrightarrow\quad \boxed{d = +2}$
 >
@@ -106,7 +123,7 @@ $$
 (8-10)+(10-10)+(12-10)=30-3(10)=0
 $$
 
-Con cualquier muestra sucede lo mismo. La suma de los datos es $n\bar{x}$. Al restar la media $n$ veces, se cancela esa cantidad.
+Con cualquier muestra sucede lo mismo. La suma de los datos es $\large n\bar{x}$. Al restar la media $\large n$ veces, se cancela esa cantidad.
 
 $$
 \sum_{i=1}^{n}(x_i-\bar{x})=\sum_{i=1}^{n}x_i-n\bar{x}=0
@@ -120,6 +137,8 @@ Imagina que debes repartir exactamente 100 bolivianos entre tres sobres. Si pone
 
 En las tarjetas, el total que debemos respetar es **cero**. Una vez fijadas dos desviaciones, la tercera queda determinada. A cada cantidad que podemos elegir antes de que la restricción determine el resto la llamamos, en este ejemplo, un **grado de libertad**.
 
+<br>
+
 | Desviaciones conocidas | La última debe valer | Grados de libertad |
 |---|---:|---:|
 | −3 | +3 | 1 de 2 |
@@ -132,7 +151,7 @@ $$\LARGE
 $$
 
 > [!TIP]
-> **Prueba con una sola tarjeta.** Si sale 8, su propia media siempre será 8 y su desviación será cero. Lo mismo ocurriría si saliera 500. Con un único dato y una media desconocida, no podemos deducir que el proceso carezca de variación. En este caso $n-1=0$ y la varianza muestral corregida queda indefinida.
+> **Prueba con una sola tarjeta.** Si sale 8, su propia media siempre será 8 y su desviación será cero. Lo mismo ocurriría si saliera 500. Con un único dato y una media desconocida, no podemos deducir que el proceso carezca de variación. En este caso $\large n-1=0$ y la varianza muestral corregida queda indefinida.
 
 Las mediciones originales pueden ser independientes. La relación aparece al **restarles la misma media calculada a partir de ellas**. Todavía queda una pregunta. ¿Por qué esa restricción afecta la cantidad que debemos usar como divisor?
 
@@ -141,6 +160,8 @@ Las mediciones originales pueden ser independientes. La relación aparece al **r
 ### 4.3 — La media que elegimos cambia la dispersión que vemos
 
 Tomemos otra vez 8, 10 y 12. Probemos distintos centros sin modificar los datos. En cada columna calculamos la distancia al cuadrado respecto del centro elegido.
+
+<br>
 
 | Dato | Centro 8 | Centro 9 | Centro 10 | Centro 11 | Centro 12 |
 |---|---:|---:|---:|---:|---:|
@@ -153,27 +174,29 @@ La suma más pequeña aparece en **10**, la media de la muestra. Prueba a mover 
 
 Esta propiedad se cumple para cualquier conjunto de números. **La media de la muestra es el centro que deja la menor suma posible de desviaciones al cuadrado.** Si la verdadera media del proceso fuera 12, medir alrededor de 10 daría 8 en lugar de 20.
 
-Aquí está el origen del sesgo. Cada muestra coloca su centro justo donde sus propios datos parecen menos dispersos según este criterio. Al repetir el procedimiento y dividir siempre entre $n$, el resultado tiende a quedar corto.
+Aquí está el origen del sesgo. Cada muestra coloca su centro justo donde sus propios datos parecen menos dispersos según este criterio. Al repetir el procedimiento y dividir siempre entre $\large n$, el resultado tiende a quedar corto.
 
 <br>
 
 ### 4.4 — ¿Por qué la corrección exacta es restar uno?
 
-Llamemos $Q$ a la suma de las desviaciones al cuadrado alrededor de la media muestral. En el ejemplo de las tarjetas, $Q=8$.
+Llamemos $\large Q$ a la suma de las desviaciones al cuadrado alrededor de la media muestral. En el ejemplo de las tarjetas, $\large Q=8$.
 
 Imagina ahora muchas muestras independientes de tamaño 3. Para facilitar las cuentas, supongamos que el proceso tiene una varianza de **9**. Las cifras de la tabla son **promedios teóricos de muchas muestras**, independientes del ejemplo de las tarjetas.
 
+<br>
+
 | Paso | Qué ocurre en promedio | Resultado |
 |---|---|---:|
-| 1 | Cada medición aporta 9 al medir su diferencia al cuadrado respecto de la media verdadera. | $3\times9=27$ |
-| 2 | La media de tres observaciones independientes tiene una varianza tres veces menor. | $9/3=3$ |
-| 3 | Al centrar las tres observaciones en su propia media, la suma de cuadrados disminuye en promedio en tres veces esa cantidad. | $3\times3=9$ |
-| 4 | Queda la suma de cuadrados alrededor de la media muestral. | $27-9=18$ |
-| 5 | Para recuperar 9 a partir de 18 dividimos entre 2. | $18/2=9$ |
+| 1 | Cada medición aporta 9 al medir su diferencia al cuadrado respecto de la media verdadera. | $\large 3\times9=27$ |
+| 2 | La media de tres observaciones independientes tiene una varianza tres veces menor. | $\large 9/3=3$ |
+| 3 | Al centrar las tres observaciones en su propia media, la suma de cuadrados disminuye en promedio en tres veces esa cantidad. | $\large 3\times3=9$ |
+| 4 | Queda la suma de cuadrados alrededor de la media muestral. | $\large 27-9=18$ |
+| 5 | Para recuperar 9 a partir de 18 dividimos entre 2. | $\large 18/2=9$ |
 
-**La clave del paso 3** se ve en la tabla anterior. Al cambiar el centro de 12 a 10, la suma bajó de 20 a 8. La reducción fue exactamente **12**, es decir, tres observaciones multiplicadas por el desplazamiento al cuadrado, $3(12-10)^2$. Esta relación se cumple para cualquier tamaño de muestra.
+**La clave del paso 3** se ve en la tabla anterior. Al cambiar el centro de 12 a 10, la suma bajó de 20 a 8. La reducción fue exactamente **12**, es decir, tres observaciones multiplicadas por el desplazamiento al cuadrado, $\large 3(12-10)^2$. Esta relación se cumple para cualquier tamaño de muestra.
 
-Con $n$ observaciones, la reducción media equivale a **una varianza poblacional**. Si al principio esperábamos $n$ veces la varianza, ahora quedan $n-1$ veces la varianza. Por eso usamos
+Con $\large n$ observaciones, la reducción media equivale a **una varianza poblacional**. Si al principio esperábamos $\large n$ veces la varianza, ahora quedan $\large n-1$ veces la varianza. Por eso usamos
 
 $$\LARGE
 \boxed{s^2=\frac{Q}{n-1}}
@@ -182,46 +205,33 @@ $$\LARGE
 $$
 
 <details>
-<summary>Demostración opcional · De dónde sale exactamente esa reducción</summary>
+<summary>📐 <strong>Demostración opcional · De dónde sale exactamente esa reducción</strong></summary>
 
-La letra $E$ indica el valor esperado, el promedio teórico al repetir el muestreo. Usamos $X_i$ y $\bar X$ en mayúsculas porque los datos y su media cambian con cada muestra.
+La letra $\large E$ indica el valor esperado, el promedio teórico al repetir el muestreo. Usamos $\large X_i$ y $\large \bar X$ en mayúsculas porque los datos y su media cambian con cada muestra.
 
 **Primero**, descomponemos la separación de cada dato respecto de la media verdadera.
 
-$$
-X_i-\mu=(X_i-\bar X)+(\bar X-\mu)
-$$
+$\displaystyle X_i-\mu=(X_i-\bar X)+(\bar X-\mu)$
 
 Al elevar al cuadrado y sumar, el término cruzado se anula porque contiene la suma de las desviaciones respecto de la media muestral, que vale cero. Queda
 
-$$
-\sum_{i=1}^{n}(X_i-\mu)^2=Q+n(\bar X-\mu)^2
-$$
+$\displaystyle \sum_{i=1}^{n}(X_i-\mu)^2=Q+n(\bar X-\mu)^2$
 
-**Segundo**, cada término de la izquierda tiene esperanza $\sigma^2$ por definición de varianza. La suma tiene esperanza $n\sigma^2$.
+**Segundo**, cada término de la izquierda tiene esperanza $\large \sigma^2$ por definición de varianza. La suma tiene esperanza $\large n\sigma^2$.
 
-**Tercero**, la media muestral tiene esperanza $\mu$. Por independencia, al sumar las observaciones se suman sus varianzas. Al dividir la suma de datos por $n$, su varianza se divide por $n^2$.
+**Tercero**, la media muestral tiene esperanza $\large \mu$. Por independencia, al sumar las observaciones se suman sus varianzas. Al dividir la suma de datos por $\large n$, su varianza se divide por $\large n^2$.
 
-$$
-E[(\bar X-\mu)^2]=\operatorname{Var}(\bar X)
-=\frac{n\sigma^2}{n^2}=\frac{\sigma^2}{n}
-$$
+$\displaystyle E[(\bar X-\mu)^2]=\operatorname{Var}(\bar X) =\frac{n\sigma^2}{n^2}=\frac{\sigma^2}{n}$
 
 **Por último**, sustituimos en la primera igualdad y despejamos.
 
-$$
-E[Q]=n\sigma^2-n\frac{\sigma^2}{n}=(n-1)\sigma^2
-$$
+$\displaystyle E[Q]=n\sigma^2-n\frac{\sigma^2}{n}=(n-1)\sigma^2$
 
-Por tanto, para $n>1$,
+Por tanto, para $\large n>1$,
 
-$$
-E\!\left[\frac{Q}{n}\right]=\frac{n-1}{n}\sigma^2
-\qquad
-E\!\left[\frac{Q}{n-1}\right]=\sigma^2
-$$
+$\displaystyle E\!\left[\frac{Q}{n}\right]=\frac{n-1}{n}\sigma^2 \qquad E\!\left[\frac{Q}{n-1}\right]=\sigma^2$
 
-La primera fórmula permite cuantificar el sesgo. Con $n=3$, dividir por 3 produce en promedio dos tercios de la varianza real. Con $n=100$, produce el 99 %.
+La primera fórmula permite cuantificar el sesgo. Con $\large n=3$, dividir por 3 produce en promedio dos tercios de la varianza real. Con $\large n=100$, produce el 99 %.
 
 </details>
 
@@ -252,9 +262,11 @@ En todos los caminos que permiten calcular la varianza, **eleva las diferencias 
 
 ### 5.1 — ¿Cuánto cambia la corrección con el tamaño de la muestra?
 
-Para pasar de $Q/n$ a $Q/(n-1)$ multiplicamos la primera varianza por $n/(n-1)$. El porcentaje de aumento usa como referencia el cálculo inicial. El sesgo porcentual usa como referencia la varianza verdadera, supuesta positiva.
+Para pasar de $\large Q/n$ a $\large Q/(n-1)$ multiplicamos la primera varianza por $\large n/(n-1)$. El porcentaje de aumento usa como referencia el cálculo inicial. El sesgo porcentual usa como referencia la varianza verdadera, supuesta positiva.
 
-| Tamaño de muestra | Porcentaje de la varianza real que recupera $Q/n$ en promedio | Factor de corrección | Aumento sobre $Q/n$ si $Q>0$ |
+<br>
+
+| Tamaño de muestra | Porcentaje de la varianza real que recupera $\large Q/n$ en promedio | Factor de corrección | Aumento sobre $\large Q/n$ si $\large Q>0$ |
 |---:|---:|---:|---:|
 | 2 | 50 % | 2 | 100 % |
 | 3 | 66,67 % | 1,5 | 50 % |
@@ -278,11 +290,11 @@ Vamos a comprobar la corrección sin depender del álgebra. Imagina una bolsa co
 
 Como conocemos todas las fichas, podemos calcular la media y la varianza de la población completa.
 
-$$
+$$\LARGE
 \mu=\frac{2+4+6}{3}=4
 $$
 
-$$
+$$\LARGE
 \sigma^2=\frac{(2-4)^2+(4-4)^2+(6-4)^2}{3}
 =\frac{8}{3}\approx 2{,}67
 $$
@@ -295,12 +307,15 @@ Ese **2,67** es el valor que queremos recuperar en promedio. Lo conocemos única
 
 Saca una ficha, anota el valor, **devuélvela a la bolsa**, mezcla y saca otra. Esto se llama **muestreo con reemplazo**. Puedes obtener dos veces el mismo valor. También distinguimos el orden de extracción. Los pares (2, 4) y (4, 2) son resultados diferentes con la misma varianza.
 
-Hay tres posibilidades en la primera extracción y tres en la segunda. Cada uno de los nueve pares tiene probabilidad $1/9$.
+Hay tres posibilidades en la primera extracción y tres en la segunda. Cada uno de los nueve pares tiene probabilidad $\large 1/9$.
 
-**Resolvamos una fila juntos.** Si sale (2, 4), la media de esa muestra es 3. Las desviaciones son −1 y +1. Sus cuadrados suman $Q=1+1=2$.
+**Resolvamos una fila juntos.** Si sale (2, 4), la media de esa muestra es 3. Las desviaciones son −1 y +1.
 
-- Con el divisor $n=2$, obtenemos $2/2=1$.
-- Con el divisor $n-1=1$, obtenemos $2/1=2$.
+- Sus cuadrados suman $\large Q=1+1=2$.
+
+- Con el divisor $\large n=2$, obtenemos $\large 2/2=1$.
+
+- Con el divisor $\large n-1=1$, obtenemos $\large 2/1=2$.
 
 Ahora calcula la fila (2, 6) antes de seguir. ¿Qué ocurre cuando salen las fichas más alejadas?
 
@@ -308,7 +323,9 @@ Ahora calcula la fila (2, 6) antes de seguir. ¿Qué ocurre cuando salen las fic
 
 ### 6.3 — Comparamos los dos métodos en las mismas nueve muestras
 
-| Muestra | Media | Suma de cuadrados $Q$ | $Q/n$ | $Q/(n-1)$ |
+<br>
+
+| Muestra | Media | Suma de cuadrados $\large Q$ | $\large Q/n$ | $\large Q/(n-1)$ |
 |---|---:|---:|---:|---:|
 | (2, 2) | 2 | 0 | 0 | 0 |
 | (2, 4) | 3 | 2 | 1 | 2 |
@@ -325,7 +342,7 @@ Ahora calcula la fila (2, 6) antes de seguir. ¿Qué ocurre cuando salen las fic
 **¿Por qué dividimos ahora entre 9?** Estamos promediando los nueve resultados posibles del experimento, todos igualmente probables. El cálculo de cada varianza muestral ya se hizo dentro de su fila.
 
 > [!IMPORTANT]
-> **Ninguna de las nueve estimaciones corregidas es 2,67.** Solo aparecen 0, 2 y 8. Sin embargo, su promedio es exactamente $8/3$, la varianza de la población. Esto es lo que significa que la corrección elimina el sesgo de la varianza.
+> **Ninguna de las nueve estimaciones corregidas es 2,67.** Solo aparecen 0, 2 y 8. Sin embargo, su promedio es exactamente $\large 8/3$, la varianza de la población. Esto es lo que significa que la corrección elimina el sesgo de la varianza.
 
 <br>
 
@@ -333,11 +350,13 @@ Ahora calcula la fila (2, 6) antes de seguir. ¿Qué ocurre cuando salen las fic
 
 Aprovechemos los mismos resultados. La desviación estándar verdadera es $\sigma=\sqrt{8/3}\approx 1{,}633$. Para calcular la desviación estándar de cada muestra tomamos la raíz de su varianza corregida.
 
+<br>
+
 | Varianza corregida | Número de muestras | Desviación estándar de cada una |
 |---:|---:|---:|
 | 0 | 3 | 0 |
-| 2 | 4 | $\sqrt{2}\approx 1{,}414$ |
-| 8 | 2 | $\sqrt{8}\approx 2{,}828$ |
+| 2 | 4 | $\large \sqrt{2}\approx 1{,}414$ |
+| 8 | 2 | $\large \sqrt{8}\approx 2{,}828$ |
 
 El promedio de las nueve desviaciones estándar es
 
@@ -346,7 +365,7 @@ $$
 =\frac{8\sqrt{2}}{9}\approx 1{,}257
 $$
 
-**1,257 es menor que 1,633.** Promediar las raíces y extraer la raíz del promedio son operaciones distintas. La corrección de Bessel elimina el sesgo de la **varianza** bajo los supuestos indicados. La desviación estándar calculada con esa varianza puede seguir subestimando la desviación poblacional en promedio, especialmente con muestras pequeñas.
+**1,257** es menor que **1,633**. Promediar las raíces y extraer la raíz del promedio son operaciones distintas. La corrección de Bessel elimina el sesgo de la **varianza** bajo los supuestos indicados. La desviación estándar calculada con esa varianza puede seguir subestimando la desviación poblacional en promedio, especialmente con muestras pequeñas.
 
 <br>
 
@@ -355,7 +374,7 @@ $$
 ## 07 — Cálculo con Python · Comprobación opcional
 
 <details>
-<summary>Reproducir las nueve muestras con la biblioteca estándar de Python</summary>
+<summary>🔵 <strong>Reproducir las nueve muestras con la biblioteca estándar de Python</strong></summary>
 
 ```python
 from itertools import product
@@ -397,10 +416,12 @@ Promedio de desviaciones: 1.2571
 
 </details>
 
-<details>
-<summary>Comparar los dos divisores con NumPy y el parámetro ddof</summary>
+<br>
 
-En estas funciones el divisor se calcula como $n-\mathrm{ddof}$. Con `ddof=1` descontamos el grado de libertad asociado a estimar la media con los mismos datos.
+<details>
+<summary>🔵 <strong>Comparar los dos divisores con NumPy y el parámetro ddof</strong></summary>
+
+En estas funciones el divisor se calcula como $\large n-\mathrm{ddof}$. Con `ddof=1` descontamos el grado de libertad asociado a estimar la media con los mismos datos.
 
 ```python
 import numpy as np
@@ -422,22 +443,34 @@ ddof=1 | Varianza 4.0000 | Desviación 2.0000
 
 </details>
 
-<br>
+<br><br>
 
 ---
 
 ## 08 — Aplicaciones prácticas · Tiempo de operación de un relé
 
-**Ejemplo complementario.** En cinco ensayos realizados bajo condiciones comparables, un relé registró tiempos de **48, 49, 50, 51 y 52 ms**. La media es 50 ms. Las desviaciones son −2, −1, 0, +1 y +2 ms. Sus cuadrados suman **10 ms²**.
+**Ejemplo complementario**
+
+En cinco ensayos realizados bajo condiciones comparables, un relé registró tiempos de **48, 49, 50, 51 y 52 ms**.
+
+- La `media` es **50 ms**.
+
+- Las desviaciones son −2, −1, 0, +1 y +2 ms.
+
+- Sus cuadrados suman **10 ms²**.
+
+<br>
 
 | Pregunta del informe | Cálculo | Interpretación |
 |---|---|---|
-| ¿Cuánto variaron los cinco registros de esta sesión? | $\sqrt{10/5}\approx 1{,}41$ ms | Dispersión descriptiva de los cinco resultados. |
-| ¿Cómo estimamos la variabilidad del proceso en futuras repeticiones bajo las mismas condiciones? | $\sqrt{10/4}\approx 1{,}58$ ms | Desviación estándar muestral basada en la varianza corregida. |
+| ¿Cuánto variaron los cinco registros de esta sesión? | $\large \sqrt{10/5}\approx 1{,}41$ ms | Dispersión descriptiva de los cinco resultados. |
+| ¿Cómo estimamos la variabilidad del proceso en futuras repeticiones bajo las mismas condiciones? | $\large \sqrt{10/4}\approx 1{,}58$ ms | Desviación estándar muestral basada en la varianza corregida. |
 
-Antes de usar la segunda interpretación, revisa si los ensayos pueden considerarse independientes y comparables. Los tiempos aparecen en orden ascendente. Si ese fue también el orden de ejecución, convendría investigar una posible tendencia, por ejemplo, un cambio de temperatura del equipo. Si solo se ordenaron para presentar la tabla, la secuencia ascendente no aporta evidencia de una tendencia temporal.
+- Antes de usar la segunda interpretación, revisa si los ensayos pueden considerarse independientes y comparables.
 
-**La corrección de Bessel no corrige el diseño del experimento.** No elimina la dependencia entre ensayos ni compensa un instrumento mal calibrado.
+- Los tiempos aparecen en orden ascendente. Si ese fue también el orden de ejecución, convendría investigar una posible tendencia, por ejemplo, un cambio de temperatura del equipo. Si solo se ordenaron para presentar la tabla, la secuencia ascendente no aporta evidencia de una tendencia temporal.
+
+- **La corrección de Bessel no corrige el diseño del experimento.** No elimina la dependencia entre ensayos ni compensa un instrumento mal calibrado.
 
 <br>
 
@@ -447,12 +480,12 @@ Antes de usar la segunda interpretación, revisa si los ensayos pueden considera
 
 | Error | Cómo evitarlo |
 |---|---|
-| «Si divido entre 2, descarto una de las tres mediciones». | Incluye los tres cuadrados en la suma. El divisor refleja la restricción entre las desviaciones. |
-| «Toda muestra exige dividir entre $n-1$». | Identifica primero el objetivo y el centro utilizado. Para describir la lista completa puedes usar $n$. |
-| «La desviación estándar se divide entre $n-1$». | Divide la suma de cuadrados y luego extrae la raíz. Con las tarjetas, $\sqrt{8/2}=2$, mientras que $\sqrt{8}/2\approx 1{,}41$. |
-| «Una sola observación demuestra que la varianza del proceso es cero». | Para estimarla alrededor de una media desconocida necesitas al menos dos observaciones. |
-| «Insesgado significa que mi estimación siempre estará cerca del valor real». | Recuerda el par (2, 6). Su varianza corregida es 8, aunque la poblacional es aproximadamente 2,67. |
-| «La corrección garantiza una desviación estándar insesgada». | Distingue la varianza de su raíz cuadrada. Revisa los dos promedios del apartado 6.4. |
+| `Si divido entre 2, descarto una de las tres mediciones` | Incluye los tres cuadrados en la suma. El divisor refleja la restricción entre las desviaciones. |
+| `Toda muestra exige dividir entre n − 1` | Identifica primero el objetivo y el centro utilizado. Para describir la lista completa puedes usar $\large n$. |
+| `La desviación estándar se divide entre n − 1` | Divide la suma de cuadrados y luego extrae la raíz. Con las tarjetas, $\large \sqrt{8/2}=2$, mientras que $\large \sqrt{8}/2\approx 1{,}41$. |
+| `Una sola observación demuestra que la varianza del proceso es cero` | Para estimarla alrededor de una media desconocida necesitas al menos dos observaciones. |
+| `Insesgado significa que mi estimación siempre estará cerca del valor real` | Recuerda el par (2, 6). Su varianza corregida es 8, aunque la poblacional es aproximadamente 2,67. |
+| `La corrección garantiza una desviación estándar insesgada` | Distingue la varianza de su raíz cuadrada. Revisa los dos promedios del apartado 6.4. |
 
 <br>
 
@@ -460,22 +493,32 @@ Antes de usar la segunda interpretación, revisa si los ensayos pueden considera
 
 ## 10 — Ideas clave y repaso activo
 
-**Media estimada → una restricción · Suma de cuadrados → división entre $n-1$ · Raíz cuadrada → unidades originales**
+- `Media estimada` → una restricción entre las desviaciones
+
+- `Varianza muestral corregida` → suma de cuadrados dividida entre $\large n-1$
+
+- `Desviación estándar muestral` → raíz de la varianza, expresada en las unidades originales
+
+---
 
 Si puedes explicar por qué el último reverso de las tarjetas está determinado y por qué el promedio de las nueve varianzas corregidas coincide con el valor verdadero, ya tienes las dos piezas centrales del razonamiento.
 
 1. Cuatro desviaciones respecto de la media muestral son −5, +2, +1 y una desconocida. ¿Cuál falta? ¿Cuántos grados de libertad hay?
+
 2. Una muestra independiente contiene **6, 8, 10 y 12**. Calcula la media, la suma de cuadrados, la varianza corregida y la desviación estándar muestral. ¿Qué desviación estándar obtendrías al describir únicamente esos cuatro datos?
+
 3. Una compañera afirma que la corrección falló porque en la bolsa obtuvo el par (2, 2) y estimó una varianza de cero. ¿Cómo responderías? ¿Qué cambiaría si conociera la media verdadera de 4 y calculara las diferencias respecto de ella?
 
+<br>
+
 <details>
-<summary>Comprobar respuestas y razonamiento</summary>
+<summary>🟢 <strong>Comprobar respuestas y razonamiento</strong></summary>
 
-**1.** Las tres desviaciones visibles suman −2. La cuarta debe valer **+2** para que el total sea cero. Hay **3 grados de libertad** porque una de las cuatro desviaciones queda fijada por las otras tres.
+1. Las tres desviaciones visibles suman −2. La cuarta debe valer **+2** para que el total sea cero. Hay **3 grados de libertad** porque una de las cuatro desviaciones queda fijada por las otras tres.
 
-**2.** La media es $36/4=9$. Las desviaciones son −3, −1, +1 y +3. La suma de cuadrados es $9+1+1+9=20$. La varianza muestral corregida es $20/3\approx 6{,}67$ y la desviación estándar muestral es $\sqrt{20/3}\approx 2{,}58$. Al describir la lista, obtenemos $\sqrt{20/4}=\sqrt{5}\approx 2{,}24$.
+2. La media es $\large 36/4=9$. Las desviaciones son −3, −1, +1 y +3. La suma de cuadrados es $\large 9+1+1+9=20$. La varianza muestral corregida es $\large 20/3\approx 6{,}67$ y la desviación estándar muestral es $\large \sqrt{20/3}\approx 2{,}58$. Al describir la lista, obtenemos $\sqrt{20/4}=\sqrt{5}\approx 2{,}24$.
 
-**3.** Con (2, 2), la media muestral es 2 y ambas desviaciones son cero. El resultado es posible. La propiedad de insesgamiento corresponde al promedio sobre todas las muestras. Si conociéramos la media verdadera de 4, las dos diferencias serían −2. Al usar ese centro conocido, la estimación de la varianza sería $(4+4)/2=4$. También puede diferir de $8/3$ en una extracción concreta.
+3. Con (2, 2), la media muestral es 2 y ambas desviaciones son cero. El resultado es posible. La propiedad de insesgamiento corresponde al promedio sobre todas las muestras. Si conociéramos la media verdadera de 4, las dos diferencias serían −2. Al usar ese centro conocido, la estimación de la varianza sería $\large (4+4)/2=4$. También puede diferir de $\large 8/3$ en una extracción concreta.
 
 </details>
 
