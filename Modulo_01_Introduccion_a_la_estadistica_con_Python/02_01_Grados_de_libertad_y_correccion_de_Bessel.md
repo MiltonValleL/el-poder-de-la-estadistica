@@ -42,6 +42,9 @@ La última columna suma **8**. A partir de aquí podemos seguir dos caminos dist
 
 En el segundo caso, desconocemos la media del proceso y la estimamos con las tres mediciones. Aquí entra en juego la **corrección de Bessel**.
 
+<br>
+
+
 > [!IMPORTANT]
 > **El orden de las operaciones importa.** Dividimos la **suma de las desviaciones al cuadrado** entre $\large n-1$ para calcular la varianza muestral. Después extraemos la raíz cuadrada para obtener la desviación estándar muestral. Las tres tarjetas siguen en el cálculo.
 
@@ -125,8 +128,8 @@ $$
 
 Con cualquier muestra sucede lo mismo. La suma de los datos es $\large n\bar{x}$. Al restar la media $\large n$ veces, se cancela esa cantidad.
 
-$$
-\sum_{i=1}^{n}(x_i-\bar{x})=\sum_{i=1}^{n}x_i-n\bar{x}=0
+$$\LARGE
+\sum_{i=1}^{n} (x_i-\bar{x}) = \sum_{i=1}^{n} x_i - n\bar{x} = 0
 $$
 
 <br>
@@ -204,37 +207,6 @@ $$\LARGE
 \boxed{s=\sqrt{\frac{Q}{n-1}}}
 $$
 
-<details>
-<summary>📐 <strong>Demostración opcional · De dónde sale exactamente esa reducción</strong></summary>
-
-La letra $\large E$ indica el valor esperado, el promedio teórico al repetir el muestreo. Usamos $\large X_i$ y $\large \bar X$ en mayúsculas porque los datos y su media cambian con cada muestra.
-
-**Primero**, descomponemos la separación de cada dato respecto de la media verdadera.
-
-$\displaystyle X_i-\mu=(X_i-\bar X)+(\bar X-\mu)$
-
-Al elevar al cuadrado y sumar, el término cruzado se anula porque contiene la suma de las desviaciones respecto de la media muestral, que vale cero. Queda
-
-$\displaystyle \sum_{i=1}^{n}(X_i-\mu)^2=Q+n(\bar X-\mu)^2$
-
-**Segundo**, cada término de la izquierda tiene esperanza $\large \sigma^2$ por definición de varianza. La suma tiene esperanza $\large n\sigma^2$.
-
-**Tercero**, la media muestral tiene esperanza $\large \mu$. Por independencia, al sumar las observaciones se suman sus varianzas. Al dividir la suma de datos por $\large n$, su varianza se divide por $\large n^2$.
-
-$\displaystyle E[(\bar X-\mu)^2]=\operatorname{Var}(\bar X) =\frac{n\sigma^2}{n^2}=\frac{\sigma^2}{n}$
-
-**Por último**, sustituimos en la primera igualdad y despejamos.
-
-$\displaystyle E[Q]=n\sigma^2-n\frac{\sigma^2}{n}=(n-1)\sigma^2$
-
-Por tanto, para $\large n>1$,
-
-$\displaystyle E\!\left[\frac{Q}{n}\right]=\frac{n-1}{n}\sigma^2 \qquad E\!\left[\frac{Q}{n-1}\right]=\sigma^2$
-
-La primera fórmula permite cuantificar el sesgo. Con $\large n=3$, dividir por 3 produce en promedio dos tercios de la varianza real. Con $\large n=100$, produce el 99 %.
-
-</details>
-
 <br>
 
 ---
@@ -250,7 +222,7 @@ flowchart TD
     A -->|"Estimar la varianza de un proceso"| C{"¿Conoces la media verdadera?"}
     C -->|"Sí, es un valor conocido"| D["Calcula las diferencias respecto de μ y divide entre n"]
     C -->|"La estimo con estos datos"| E{"¿Tienes al menos dos observaciones?"}
-    E -->|"Sí"| F["Calcula las diferencias respecto de la media muestral y divide entre n − 1"]
+    E -->|"Sí"| F["Calcula las diferencias respecto de la media muestral y divide entre n−1"]
     E -->|"No"| G["Necesitas más observaciones"]
 ```
 
@@ -266,7 +238,7 @@ Para pasar de $\large Q/n$ a $\large Q/(n-1)$ multiplicamos la primera varianza 
 
 <br>
 
-| Tamaño de muestra | Porcentaje de la varianza real que recupera $\large Q/n$ en promedio | Factor de corrección | Aumento sobre $\large Q/n$ si $\large Q>0$ |
+| Tamaño de muestra | % de la varianza real que recupera $\large Q/n$ en promedio | Factor de corrección | Aumento sobre $\large Q/n$ si $\large Q>0$ |
 |---:|---:|---:|---:|
 | 2 | 50 % | 2 | 100 % |
 | 3 | 66,67 % | 1,5 | 50 % |
@@ -282,7 +254,7 @@ Por ejemplo, si una cantidad baja de 100 a 50, pierde el 50 %. Para pasar de 50 
 
 ## 06 — Ejemplo resuelto · Las nueve muestras posibles
 
-Vamos a comprobar la corrección sin depender del álgebra. Imagina una bolsa con tres fichas marcadas **2, 4 y 6**. Cada ficha tiene la misma probabilidad de salir.
+>Vamos a comprobar la corrección sin depender del álgebra. Imagina una bolsa con tres fichas marcadas **2, 4 y 6**. Cada ficha tiene la misma probabilidad de salir.
 
 <br>
 
@@ -516,7 +488,7 @@ Si puedes explicar por qué el último reverso de las tarjetas está determinado
 
 1. Las tres desviaciones visibles suman −2. La cuarta debe valer **+2** para que el total sea cero. Hay **3 grados de libertad** porque una de las cuatro desviaciones queda fijada por las otras tres.
 
-2. La media es $\large 36/4=9$. Las desviaciones son −3, −1, +1 y +3. La suma de cuadrados es $\large 9+1+1+9=20$. La varianza muestral corregida es $\large 20/3\approx 6{,}67$ y la desviación estándar muestral es $\large \sqrt{20/3}\approx 2{,}58$. Al describir la lista, obtenemos $\sqrt{20/4}=\sqrt{5}\approx 2{,}24$.
+2. La media es $\large 36/4=9$. Las desviaciones son −3, −1, +1 y +3. La suma de cuadrados es $\large 9+1+1+9=20$. La varianza muestral corregida es $\large 20/3\approx 6{,}67$ y la desviación estándar muestral es $\large \sqrt{20/3}\approx 2{,}58$. Al describir la lista, obtenemos $\large\sqrt{20/4}=\sqrt{5}\approx 2{,}24$.
 
 3. Con (2, 2), la media muestral es 2 y ambas desviaciones son cero. El resultado es posible. La propiedad de insesgamiento corresponde al promedio sobre todas las muestras. Si conociéramos la media verdadera de 4, las dos diferencias serían −2. Al usar ese centro conocido, la estimación de la varianza sería $\large (4+4)/2=4$. También puede diferir de $\large 8/3$ en una extracción concreta.
 
