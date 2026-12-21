@@ -18,7 +18,7 @@
 
 En un equipo de ocho jugadores, marcar **23 goles** puede ser suficiente para liderar la tabla. En otro, si dos compañeros marcaron más, esos mismos **23 goles** dejan al jugador en tercer lugar. ¿Qué cambió? El grupo con el que lo comparamos.
 
-La [tendencia central](./01_Medidas_de_tendencia_central.md) nos ayuda a describir un valor típico y la [dispersión](./02_Medidas_de_dispersion.md) indica cuánto varían los datos. Las **medidas de posición** añaden otra perspectiva. Una vez ordenados los valores, permiten ubicar una observación en la parte inferior, central o superior del grupo.
+La [tendencia central](./01_Medidas_de_tendencia_central.md) nos ayuda a describir un valor típico y la [dispersión](./02_Medidas_de_dispersion.md) indica cuánto varían los datos. Las **medidas de posición** añaden otra perspectiva. `Una vez ordenados los valores`, permiten ubicar una observación en la parte inferior, central o superior del grupo.
 
 <br>
 
@@ -125,7 +125,9 @@ $$
 
 Si el primer cuartil es **5 minutos** y el tercero es **18 minutos**, el intervalo central va de **5** a **18 minutos**. Su amplitud es **13 minutos**.
 
-Los cuartiles indican **posición**. Su diferencia mide **dispersión** y conserva las unidades originales.
+> [!IMPORTANT]
+>- Los cuartiles indican **posición**.
+>- Su diferencia mide **dispersión** y conserva las unidades originales.
 
 <br>
 
@@ -255,6 +257,7 @@ La función siguiente utiliza la biblioteca estándar de Python. Recibe al menos
 ```python
 from statistics import median
 
+
 def resumen_cinco(datos):
     ordenados = sorted(datos)
     if len(ordenados) < 2:
@@ -262,8 +265,14 @@ def resumen_cinco(datos):
     mitad = len(ordenados) // 2
     inferior = ordenados[:mitad]
     superior = ordenados[-mitad:]
-    return (ordenados[0], median(inferior), median(ordenados),
-            median(superior), ordenados[-1])
+    return (
+        ordenados[0],
+        median(inferior),
+        median(ordenados),
+        median(superior),
+        ordenados[-1],
+    )
+
 
 goles = [11, 12, 14, 18, 22, 23, 27, 33]
 resumen = resumen_cinco(goles)
