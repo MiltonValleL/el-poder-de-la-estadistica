@@ -14,6 +14,8 @@
 
    - [Lectura complementaria 02.01 · Grados de libertad y corrección de Bessel](./02_01_Grados_de_libertad_y_correccion_de_Bessel.md)
 
+3. [Repasar las medidas de posición](./03_Medidas_de_posicion.md)
+
 ---
 
 <br><br>
