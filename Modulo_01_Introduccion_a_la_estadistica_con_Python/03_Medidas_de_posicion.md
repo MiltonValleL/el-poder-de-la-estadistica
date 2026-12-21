@@ -249,6 +249,8 @@ Cada punto representa a un jugador. El punto de **23 goles** está a la derecha 
 
 ## 07 — Cálculo con Python · Comprobación opcional
 
+<br>
+
 <details>
 <summary>🔵 <strong>Verificar los cuartiles y la posición del jugador con Python</strong></summary>
 
@@ -297,6 +299,11 @@ Las dos porciones toman la misma cantidad de datos desde cada extremo. Con una c
 
 </details>
 
+<br>
+
+>>---
+
+<br>
 <details>
 <summary>🟠 <strong>Entender por qué otro programa podría devolver cuartiles distintos</strong></summary>
 
