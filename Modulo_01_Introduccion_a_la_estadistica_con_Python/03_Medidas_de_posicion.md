@@ -388,6 +388,11 @@ Separa cada lista en dos mitades de cuatro elementos. Identifica qué parejas de
 
 <br>
 
+>>---
+
+<br>
+
+
 <details>
 <summary>🟢 <strong>Comprobar respuestas y razonamiento</strong></summary>
 
